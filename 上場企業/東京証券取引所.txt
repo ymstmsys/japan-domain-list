@@ -810,7 +810,6 @@
 3539	ＪＭホールディングス	jm-holdings.co.jp
 3542	ベガコーポレーション	www.vega-c.com
 3543	コメダホールディングス	www.komeda-holdings.co.jp
-3544	サツドラホールディングス	satudora-hd.co.jp
 3547	ユニシアホールディングス	unisia.co.jp
 3548	バロックジャパンリミテッド	www.baroque-global.com
 3549	クスリのアオキホールディングス	www.kusuri-aoki-hd.co.jp
@@ -1147,7 +1146,6 @@
 4175	ｃｏｌｙ	colyinc.com
 4176	ココナラ	coconala.co.jp
 4177	ｉ‐ｐｌｕｇ	i-plug.co.jp
-4178	Ｓｈａｒｉｎｇ　Ｉｎｎｏｖａｔｉｏｎｓ	sharing-innovations.com
 4179	ジーネクスト	www.gnext.co.jp
 417A	ブルーゾーンホールディングス	www.bluezonesholdings.co.jp
 4180	Ａｐｐｉｅｒ　Ｇｒｏｕｐ	www.appier.com
@@ -1939,7 +1937,6 @@
 603A	アイ・グリッド・ソリューションズ	igrid.co.jp
 6040	日本スキー場開発	www.nippon-ski.jp
 6042	ニッキ	www.nikkinet.co.jp
-6044	三機サービス	www.sanki-s.co.jp
 6045	レントラックス	www.rentracks.co.jp
 6046	リンクバル	linkbal.co.jp
 6047	Ｇｕｎｏｓｙ	gunosy.co.jp
@@ -2235,6 +2232,7 @@
 6537	ＷＡＳＨハウス	corporate.wash-house.jp
 6538	ディスラプターズ	disruptors.co.jp
 6539	ＭＳ－Ｊａｐａｎ	company.jmsc.co.jp
+653A	ＭａｂＧｅｎｅｓｉｓ	mabgenesis.com
 6540	船場	www.semba1008.co.jp
 6543	日宣	www.nissenad.co.jp
 6544	ジャパンエレベーターサービスホールディングス	www.jes24.co.jp
@@ -2256,6 +2254,7 @@
 6564	ミダックホールディングス	www.midac.jp
 6566	要興業	www.kaname-k.co.jp
 6568	神戸天然物化学	www.kncweb.co.jp
+656A	Ａｌｌｇａｎｉｚｅ　Ｈｏｌｄｉｎｇｓ	www.allganize.ai
 6570	共和コーポレーション	www.kyowa-corp.co.jp
 6571	キュービーネットホールディングス	www.qbnet.jp
 6572	オープングループ	open-group.co.jp
@@ -2264,15 +2263,18 @@
 6577	ベストワンドットコム	www.best1cruise-corp.info
 6578	コレックホールディングス	www.correc.co.jp
 6579	ログリー	corp.logly.co.jp
+657A	ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ	www.hijojo-partners.com
 6580	ライトアップ	www.writeup.jp
 6584	三櫻工業	www.sanoh.com
 6586	マキタ	www.makita.co.jp
 6588	東芝テック	www.toshibatec.co.jp
+658A	ｅｓｔｉｅ	www.estie.jp
 6590	芝浦メカトロニクス	www.shibaura.co.jp
 6592	マブチモーター	www.mabuchi-motor.co.jp
 6594	ニデック	www.nidec.com
 6597	ＨＰＣシステムズ	www.hpc.co.jp
 6599	エブレン	ebrain.co.jp
+660A	ＲＥＣＥＰＴＩＯＮＩＳＴ	receptionist.co.jp
 6612	バルミューダ	corp.balmuda.com
 6613	ＱＤレーザ	www.qdlaser.com
 6614	シキノハイテック	www.shikino.co.jp
@@ -2298,6 +2300,7 @@
 6645	オムロン	www.omron.com
 6647	森尾電機	www.morio.co.jp
 6648	かわでん	www.kawaden.co.jp
+664A	ＴＯＫＩＵＭ	corp.tokium.jp
 6651	日東工業	www.nito.co.jp
 6652	ＩＤＥＣ	jp.idec.com
 6653	正興電機製作所	www.seiko-denki.co.jp
@@ -2315,6 +2318,7 @@
 6676	ＢＵＦＦＡＬＯ	www.buffalo.jp
 6677	エスケーエレクトロニクス	www.sk-el.co.jp
 6678	テクノメディカ	www.technomedica.co.jp
+667A	ジャパンホームシールド	ir.j-shield.co.jp
 6694	ズーム	ir.zoom.co.jp
 6696	トラース・オン・プロダクト	www.traas.co.jp
 6699	ダイヤモンドエレクトリックホールディングス	www.diaelec-hd.co.jp
@@ -2736,7 +2740,6 @@
 7520	エコス	www.eco-s.co.jp
 7521	ムサシ	www.musashinet.co.jp
 7522	ワタミ	www.watami.co.jp
-7523	アールビバン	www.artvivant.co.jp
 7524	マルシェ	www.marche.co.jp
 7525	リックス	www.rix.co.jp
 7527	システムソフト	www.systemsoft.co.jp
