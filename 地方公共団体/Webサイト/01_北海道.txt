@@ -178,7 +178,7 @@
 標津町	www.shibetsutown.jp
 羅臼町	www.rausu-town.jp
 #色丹村
-泊村	www.vill.tomari.hokkaido.jp
+#泊村
 #留夜別村
 #留別村
 #紗那村

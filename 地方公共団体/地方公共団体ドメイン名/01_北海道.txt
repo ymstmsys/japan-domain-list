@@ -44,7 +44,7 @@
 #森町	town.mori.hokkaido.jp
 八雲町	town.yakumo.hokkaido.jp
 #長万部町	town.oshamambe.hokkaido.jp
-江差町	town.esashi.hokkaido.jp
+#江差町	town.hiyama-esashi.hokkaido.jp
 #上ノ国町	town.kaminokuni.hokkaido.jp
 厚沢部町	town.assabu.hokkaido.jp
 #乙部町	town.otobe.hokkaido.jp
@@ -178,7 +178,7 @@
 #標津町	town.shibetsu.hokkaido.jp
 #羅臼町	town.rausu.hokkaido.jp
 #色丹村	vill.shikotan.hokkaido.jp
-泊村	vill.tomari.hokkaido.jp
+#泊村	vill.kunashiri-tomari.hokkaido.jp
 #留夜別村	vill.ruyabetsu.hokkaido.jp
 #留別村	vill.rubetsu.hokkaido.jp
 #紗那村	vill.shana.hokkaido.jp
