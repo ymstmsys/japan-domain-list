@@ -3,8 +3,8 @@
 大船渡市	www.city.ofunato.iwate.jp
 花巻市	www.city.hanamaki.iwate.jp
 北上市	www.city.kitakami.iwate.jp
-久慈市	www.city.kuji.iwate.jp
-遠野市	www.city.tono.iwate.jp
+久慈市	www.city.kuji.lg.jp
+遠野市	www.city.tono.lg.jp
 一関市	www.city.ichinoseki.iwate.jp
 陸前高田市	www.city.rikuzentakata.iwate.jp
 釜石市	www.city.kamaishi.iwate.jp
@@ -13,7 +13,7 @@
 奥州市	www.city.oshu.iwate.jp
 滝沢市	www.city.takizawa.iwate.jp
 雫石町	www.town.shizukuishi.iwate.jp
-葛巻町	www.town.kuzumaki.iwate.jp
+葛巻町	www.town.kuzumaki.lg.jp
 岩手町	town.iwate.iwate.jp
 紫波町	www.town.shiwa.iwate.jp
 矢巾町	www.town.yahaba.iwate.jp

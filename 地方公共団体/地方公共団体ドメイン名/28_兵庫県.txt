@@ -24,7 +24,7 @@
 南あわじ市	city.minamiawaji.hyogo.jp
 朝来市	city.asago.hyogo.jp
 淡路市	city.awaji.hyogo.jp
-宍粟市	city.shiso.hyogo.jp
+#宍粟市	city.shiso.hyogo.jp
 #加東市	city.kato.hyogo.jp
 たつの市	city.tatsuno.hyogo.jp
 猪名川町	town.inagawa.hyogo.jp

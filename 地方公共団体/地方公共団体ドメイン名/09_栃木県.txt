@@ -8,7 +8,7 @@
 真岡市	city.moka.tochigi.jp
 大田原市	city.ohtawara.tochigi.jp
 矢板市	city.yaita.tochigi.jp
-#那須塩原市	city.nasushiobara.tochigi.jp
+那須塩原市	city.nasushiobara.tochigi.jp
 #さくら市	city.sakura.tochigi.jp
 #那須烏山市	city.nasukarasuyama.tochigi.jp
 #下野市	city.shimotsuke.tochigi.jp

@@ -1,6 +1,6 @@
 大阪市	www.city.osaka.lg.jp
 堺市	www.city.sakai.lg.jp
-岸和田市	www.city.kishiwada.osaka.jp
+岸和田市	www.city.kishiwada.lg.jp
 豊中市	www.city.toyonaka.osaka.jp
 池田市	www.city.ikeda.osaka.jp
 吹田市	www.city.suita.osaka.jp
@@ -19,7 +19,7 @@
 大東市	www.city.daito.lg.jp
 和泉市	www.city.osaka-izumi.lg.jp
 箕面市	www.city.minoh.lg.jp
-柏原市	www.city.kashiwara.osaka.jp
+柏原市	www.city.kashiwara.lg.jp
 羽曳野市	www.city.habikino.lg.jp
 門真市	www.city.kadoma.osaka.jp
 摂津市	www.city.settsu.osaka.jp
@@ -31,7 +31,7 @@
 交野市	www.city.katano.osaka.jp
 大阪狭山市	www.city.osakasayama.osaka.jp
 阪南市	www.city.hannan.lg.jp
-島本町	www.shimamotocho.jp
+島本町	www.town.shimamoto.lg.jp
 豊能町	www.town.toyono.osaka.jp
 能勢町	www.town.nose.osaka.jp
 忠岡町	www.town.tadaoka.osaka.jp

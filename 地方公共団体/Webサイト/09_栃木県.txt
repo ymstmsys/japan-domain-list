@@ -1,4 +1,4 @@
-宇都宮市	www.city.utsunomiya.tochigi.jp
+宇都宮市	www.city.utsunomiya.lg.jp
 足利市	www.city.ashikaga.tochigi.jp
 栃木市	www.city.tochigi.lg.jp
 佐野市	www.city.sano.lg.jp
@@ -8,12 +8,12 @@
 真岡市	www.city.moka.lg.jp
 大田原市	www.city.ohtawara.tochigi.jp
 矢板市	www.city.yaita.tochigi.jp
-那須塩原市	www.city.nasushiobara.lg.jp
+那須塩原市	www.city.nasushiobara.tochigi.jp
 さくら市	www.city.tochigi-sakura.lg.jp
 那須烏山市	www.city.nasukarasuyama.lg.jp
 下野市	www.city.shimotsuke.lg.jp
 上三川町	www.town.kaminokawa.lg.jp
-益子町	www.town.mashiko.tochigi.jp
+益子町	www.town.mashiko.lg.jp
 茂木町	www.town.motegi.tochigi.jp
 市貝町	www.town.ichikai.tochigi.jp
 芳賀町	www.town.tochigi-haga.lg.jp

@@ -21,7 +21,7 @@
 菊川市	www.city.kikugawa.shizuoka.jp
 伊豆の国市	www.city.izunokuni.shizuoka.jp
 牧之原市	www.city.makinohara.shizuoka.jp
-東伊豆町	www.town.higashiizu.shizuoka.jp
+東伊豆町	www.town.higashiizu.lg.jp
 河津町	www.town.kawazu.shizuoka.jp
 南伊豆町	www.town.minamiizu.shizuoka.jp
 松崎町	www.town.matsuzaki.shizuoka.jp

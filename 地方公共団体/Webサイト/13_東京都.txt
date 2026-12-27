@@ -14,7 +14,7 @@
 中野区	www.city.tokyo-nakano.lg.jp
 杉並区	www.city.suginami.tokyo.jp
 豊島区	www.city.toshima.lg.jp
-北区	www.city.kita.tokyo.jp
+北区	www.city.kita.lg.jp
 荒川区	www.city.arakawa.tokyo.jp
 板橋区	www.city.itabashi.tokyo.jp
 練馬区	www.city.nerima.tokyo.jp
@@ -28,7 +28,7 @@
 青梅市	www.city.ome.tokyo.jp
 府中市	www.city.fuchu.tokyo.jp
 昭島市	www.city.akishima.lg.jp
-調布市	www.city.chofu.tokyo.jp
+調布市	www.city.chofu.lg.jp
 町田市	www.city.machida.tokyo.jp
 小金井市	www.city.koganei.lg.jp
 小平市	www.city.kodaira.tokyo.jp
@@ -54,9 +54,9 @@
 大島町	www.town.oshima.tokyo.jp
 利島村	www.toshimamura.org
 新島村	www.niijima.com
-神津島村	vill.kouzushima.tokyo.jp
+神津島村	www.vill.kouzushima.tokyo.jp
 三宅村	www.vill.miyake.tokyo.jp
-御蔵島村	www.mikurasima.jp
+御蔵島村	www.vill.mikurasima.tokyo.jp
 八丈町	www.town.hachijo.tokyo.jp
 青ヶ島村	www.vill.aogashima.tokyo.jp
 小笠原村	www.vill.ogasawara.tokyo.jp

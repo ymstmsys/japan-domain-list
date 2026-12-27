@@ -20,8 +20,8 @@
 蕨市	city.warabi.saitama.jp
 戸田市	city.toda.saitama.jp
 入間市	city.iruma.saitama.jp
-朝霞市	city.asaka.saitama.jp
-志木市	city.shiki.saitama.jp
+#朝霞市	city.asaka.saitama.jp
+#志木市	city.shiki.saitama.jp
 #和光市	city.wako.saitama.jp
 #新座市	city.niiza.saitama.jp
 #桶川市	city.okegawa.saitama.jp

@@ -15,7 +15,7 @@
 時津町	town.togitsu.nagasaki.jp
 #東彼杵町	town.higashisonogi.nagasaki.jp
 #川棚町	town.kawatana.nagasaki.jp
-波佐見町	town.hasami.nagasaki.jp
+#波佐見町	town.hasami.nagasaki.jp
 #小値賀町	town.ojika.nagasaki.jp
 #佐々町	town.saza.nagasaki.jp
 新上五島町	town.shinkamigoto.nagasaki.jp

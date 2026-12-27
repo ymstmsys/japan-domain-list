@@ -13,7 +13,7 @@
 大崎市	www.city.osaki.miyagi.jp
 富谷市	www.tomiya-city.miyagi.jp
 蔵王町	www.town.zao.miyagi.jp
-七ヶ宿町	town.shichikashuku.miyagi.jp
+七ヶ宿町	www.town.shichikashuku.miyagi.jp
 大河原町	www.town.ogawara.miyagi.jp
 村田町	www.town.murata.miyagi.jp
 柴田町	www.town.shibata.miyagi.jp

@@ -1,4 +1,4 @@
-さいたま市	www.city.saitama.jp
+さいたま市	www.city.saitama.lg.jp
 川越市	www.city.kawagoe.saitama.jp
 熊谷市	www.city.kumagaya.lg.jp
 川口市	www.city.kawaguchi.lg.jp
@@ -60,4 +60,4 @@
 寄居町	www.town.yorii.saitama.jp
 宮代町	www.town.miyashiro.lg.jp
 杉戸町	www.town.sugito.lg.jp
-松伏町	www.town.matsubushi.saitama.jp
+松伏町	www.town.matsubushi.lg.jp

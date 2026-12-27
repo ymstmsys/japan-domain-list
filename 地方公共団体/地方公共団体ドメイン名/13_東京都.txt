@@ -40,7 +40,7 @@
 狛江市	city.komae.tokyo.jp
 #東大和市	city.higashiyamato.tokyo.jp
 #清瀬市	city.kiyose.tokyo.jp
-#東久留米市	city.higashikurume.tokyo.jp
+東久留米市	city.higashikurume.tokyo.jp
 #武蔵村山市	city.musashimurayama.tokyo.jp
 多摩市	city.tama.tokyo.jp
 稲城市	city.inagi.tokyo.jp

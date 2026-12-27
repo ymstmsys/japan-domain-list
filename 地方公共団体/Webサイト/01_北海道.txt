@@ -22,7 +22,7 @@
 三笠市	www.city.mikasa.hokkaido.jp
 根室市	www.city.nemuro.hokkaido.jp
 千歳市	www.city.chitose.lg.jp
-滝川市	www.city.takikawa.hokkaido.jp
+滝川市	www.city.takikawa.lg.jp
 砂川市	www.city.sunagawa.hokkaido.jp
 歌志内市	www.city.utashinai.hokkaido.jp
 深川市	www.city.fukagawa.lg.jp
@@ -86,11 +86,11 @@
 沼田町	www.town.numata.hokkaido.jp
 鷹栖町	www.town.takasu.hokkaido.jp
 東神楽町	www.town.higashikagura.lg.jp
-当麻町	town.tohma.hokkaido.jp
+当麻町	www.town.tohma.hokkaido.jp
 比布町	www.town.pippu.hokkaido.jp
 愛別町	www.town.aibetsu.hokkaido.jp
 上川町	www.town.hokkaido-kamikawa.lg.jp
-東川町	town.higashikawa.hokkaido.jp
+東川町	higashikawa-town.jp
 美瑛町	town.biei.hokkaido.jp
 上富良野町	www.town.kamifurano.hokkaido.jp
 中富良野町	www.town.nakafurano.lg.jp
@@ -116,7 +116,7 @@
 枝幸町	www.esashi.jp
 豊富町	www.town.toyotomi.hokkaido.jp
 礼文町	www.town.rebun.hokkaido.jp
-利尻町	www.town.rishiri.hokkaido.jp
+利尻町	rishiri-town.jp
 利尻富士町	www.town.rishirifuji.hokkaido.jp
 幌延町	www.town.horonobe.lg.jp
 美幌町	www.town.bihoro.hokkaido.jp
@@ -169,7 +169,7 @@
 釧路町	www.town.kushiro.lg.jp
 厚岸町	www.akkeshi-town.jp
 浜中町	www.townhamanaka.jp
-標茶町	town.shibecha.hokkaido.jp
+標茶町	hokkaido.shibecha.jp
 弟子屈町	www.town.teshikaga.hokkaido.jp
 鶴居村	www.vill.tsurui.lg.jp
 白糠町	www.town.shiranuka.lg.jp

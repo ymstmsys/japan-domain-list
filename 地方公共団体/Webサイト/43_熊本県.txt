@@ -22,7 +22,7 @@
 南小国町	www.town.minamioguni.lg.jp
 小国町	www.town.kumamoto-oguni.lg.jp
 産山村	www.ubuyama-v.jp
-高森町	town.takamori.kumamoto.jp
+高森町	www.town.kumamoto-takamori.lg.jp
 西原村	www.vill.nishihara.kumamoto.jp
 南阿蘇村	www.vill.minamiaso.lg.jp
 御船町	www.town.mifune.kumamoto.jp
@@ -31,9 +31,9 @@
 甲佐町	www.town.kosa.lg.jp
 山都町	www.town.kumamoto-yamato.lg.jp
 氷川町	www.town.hikawa.kumamoto.jp
-芦北町	www.ashikita-t.kumamoto-sgn.jp
+芦北町	www.town.ashikita.lg.jp
 津奈木町	www.town.tsunagi.lg.jp
-錦町	www.nishiki-machi.com
+錦町	www.town.kumamoto-nishiki.lg.jp
 多良木町	www.town.taragi.lg.jp
 湯前町	www.town.yunomae.lg.jp
 水上村	www.vill.mizukami.lg.jp

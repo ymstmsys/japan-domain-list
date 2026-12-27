@@ -22,7 +22,7 @@
 南小国町	town.minamioguni.kumamoto.jp
 小国町	town.oguni.kumamoto.jp
 #産山村	vill.ubuyama.kumamoto.jp
-高森町	town.takamori.kumamoto.jp
+#高森町	town.takamori.kumamoto.jp
 西原村	vill.nishihara.kumamoto.jp
 #南阿蘇村	vill.minamiaso.kumamoto.jp
 御船町	town.mifune.kumamoto.jp

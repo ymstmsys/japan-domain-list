@@ -14,7 +14,7 @@
 江田島市	www.city.etajima.hiroshima.jp
 府中町	www.town.fuchu.hiroshima.jp
 海田町	www.town.kaita.lg.jp
-熊野町	www.town.kumano.hiroshima.jp
+熊野町	www.town.kumano.lg.jp
 坂町	www.town.saka.lg.jp
 安芸太田町	www.akiota.jp
 北広島町	www.town.kitahiroshima.lg.jp

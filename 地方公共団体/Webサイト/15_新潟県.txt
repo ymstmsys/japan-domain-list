@@ -15,7 +15,7 @@
 上越市	www.city.joetsu.niigata.jp
 阿賀野市	www.city.agano.niigata.jp
 佐渡市	www.city.sado.niigata.jp
-魚沼市	www.city.uonuma.niigata.jp
+魚沼市	www.city.uonuma.lg.jp
 南魚沼市	www.city.minamiuonuma.niigata.jp
 胎内市	www.city.tainai.niigata.jp
 聖籠町	www.town.seiro.niigata.jp

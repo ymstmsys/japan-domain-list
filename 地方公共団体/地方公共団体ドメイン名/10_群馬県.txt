@@ -14,7 +14,7 @@
 吉岡町	town.yoshioka.gunma.jp
 上野村	vill.ueno.gunma.jp
 神流町	town.kanna.gunma.jp
-下仁田町	town.shimonita.gunma.jp
+#下仁田町	town.shimonita.gunma.jp
 南牧村	vill.nanmoku.gunma.jp
 甘楽町	town.kanra.gunma.jp
 中之条町	town.nakanojo.gunma.jp

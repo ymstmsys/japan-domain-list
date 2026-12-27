@@ -20,7 +20,7 @@
 我孫子市	city.abiko.chiba.jp
 鴨川市	city.kamogawa.chiba.jp
 鎌ケ谷市	city.kamagaya.chiba.jp
-君津市	city.kimitsu.chiba.jp
+#君津市	city.kimitsu.chiba.jp
 富津市	city.futtsu.chiba.jp
 浦安市	city.urayasu.chiba.jp
 四街道市	city.yotsukaido.chiba.jp

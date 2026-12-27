@@ -1,4 +1,4 @@
-佐賀市	city.saga.saga.jp
+#佐賀市	city.saga.saga.jp
 唐津市	city.karatsu.saga.jp
 #鳥栖市	city.tosu.saga.jp
 多久市	city.taku.saga.jp

@@ -3,7 +3,7 @@
 坂出市	www.city.sakaide.lg.jp
 善通寺市	www.city.zentsuji.kagawa.jp
 観音寺市	www.city.kanonji.kagawa.jp
-さぬき市	www.city.sanuki.kagawa.jp
+さぬき市	www.city.sanuki.lg.jp
 東かがわ市	www.higashikagawa.jp
 三豊市	www.city.mitoyo.lg.jp
 土庄町	www.town.tonosho.kagawa.jp

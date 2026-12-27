@@ -16,7 +16,7 @@
 勝浦市	www.city.katsuura.lg.jp
 市原市	www.city.ichihara.chiba.jp
 流山市	www.city.nagareyama.chiba.jp
-八千代市	www.city.yachiyo.chiba.jp
+八千代市	www.city.yachiyo.lg.jp
 我孫子市	www.city.abiko.chiba.jp
 鴨川市	www.city.kamogawa.lg.jp
 鎌ケ谷市	www.city.kamagaya.chiba.jp

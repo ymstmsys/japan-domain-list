@@ -14,8 +14,8 @@
 伊賀市	www.city.iga.lg.jp
 木曽岬町	www.town.kisosaki.lg.jp
 東員町	www.town.toin.lg.jp
-菰野町	www.town.komono.mie.jp
-朝日町	www.town.asahi.mie.jp
+菰野町	www2.town.komono.mie.jp
+朝日町	www2.town.asahi.mie.jp
 川越町	www.town.kawagoe.mie.jp
 多気町	www.town.taki.mie.jp
 明和町	www.town.meiwa.mie.jp

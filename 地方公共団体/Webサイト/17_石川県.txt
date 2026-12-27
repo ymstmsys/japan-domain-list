@@ -5,9 +5,9 @@
 珠洲市	www.city.suzu.lg.jp
 加賀市	www.city.kaga.ishikawa.jp
 羽咋市	www.city.hakui.lg.jp
-かほく市	www.city.kahoku.ishikawa.jp
+かほく市	www.city.kahoku.lg.jp
 白山市	www.city.hakusan.lg.jp
-能美市	www.city.nomi.ishikawa.jp
+能美市	www.city.nomi.lg.jp
 野々市市	www.city.nonoichi.lg.jp
 川北町	www.town.kawakita.ishikawa.jp
 津幡町	www.town.tsubata.lg.jp

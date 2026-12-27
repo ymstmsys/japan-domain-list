@@ -26,11 +26,11 @@
 京都府	www.pref.kyoto.jp
 大阪府	www.pref.osaka.lg.jp
 兵庫県	web.pref.hyogo.lg.jp
-奈良県	www.pref.nara.jp
+奈良県	www.pref.nara.lg.jp
 和歌山県	www.pref.wakayama.lg.jp
 鳥取県	www.pref.tottori.lg.jp
 島根県	www.pref.shimane.lg.jp
-岡山県	www.pref.okayama.jp
+岡山県	www.pref.okayama.lg.jp
 広島県	www.pref.hiroshima.lg.jp
 山口県	www.pref.yamaguchi.lg.jp
 徳島県	www.pref.tokushima.lg.jp

@@ -30,4 +30,4 @@
 #真鶴町	town.manatsuru.kanagawa.jp
 湯河原町	town.yugawara.kanagawa.jp
 愛川町	town.aikawa.kanagawa.jp
-#清川村	vill.kiyokawa.kanagawa.jp
+清川村	town.kiyokawa.kanagawa.jp

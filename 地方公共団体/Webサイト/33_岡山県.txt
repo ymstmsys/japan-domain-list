@@ -23,5 +23,5 @@
 奈義町	www.town.nagi.okayama.jp
 西粟倉村	www.vill.nishiawakura.okayama.jp
 久米南町	www.town.kumenan.lg.jp
-美咲町	www.town.misaki.okayama.jp
+美咲町	www.town.okayama-misaki.lg.jp
 吉備中央町	www.town.kibichuo.lg.jp

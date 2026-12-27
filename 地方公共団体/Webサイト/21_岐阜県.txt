@@ -8,7 +8,7 @@
 瑞浪市	www.city.mizunami.lg.jp
 羽島市	www.city.hashima.lg.jp
 恵那市	www.city.ena.lg.jp
-美濃加茂市	www.city.minokamo.gifu.jp
+美濃加茂市	www.city.minokamo.lg.jp
 土岐市	www.city.toki.lg.jp
 各務原市	www.city.kakamigahara.lg.jp
 可児市	www.city.kani.lg.jp
@@ -26,7 +26,7 @@
 関ケ原町	www.town.sekigahara.gifu.jp
 神戸町	www.town.godo.gifu.jp
 輪之内町	town.wanouchi.gifu.jp
-安八町	www.town.anpachi.gifu.jp
+安八町	www.town.anpachi.lg.jp
 揖斐川町	www.town.ibigawa.lg.jp
 大野町	www.town-ono.jp
 池田町	www.town.gifu-ikeda.lg.jp
@@ -39,4 +39,4 @@
 白川町	www.town.shirakawa.lg.jp
 東白川村	www.vill.higashishirakawa.gifu.jp
 御嵩町	www.town.mitake.lg.jp
-白川村	shirakawa-go.org
+白川村	www.vill.shirakawa.lg.jp

@@ -17,7 +17,7 @@
 春日市	city.kasuga.fukuoka.jp
 大野城市	city.onojo.fukuoka.jp
 宗像市	city.munakata.fukuoka.jp
-太宰府市	city.dazaifu.fukuoka.jp
+#太宰府市	city.dazaifu.fukuoka.jp
 古賀市	city.koga.fukuoka.jp
 #福津市	city.fukutsu.fukuoka.jp
 うきは市	city.ukiha.fukuoka.jp

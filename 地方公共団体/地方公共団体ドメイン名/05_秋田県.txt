@@ -1,5 +1,5 @@
 秋田市	city.akita.akita.jp
-能代市	city.noshiro.akita.jp
+#能代市	city.noshiro.akita.jp
 #横手市	city.yokote.akita.jp
 大館市	city.odate.akita.jp
 男鹿市	city.oga.akita.jp

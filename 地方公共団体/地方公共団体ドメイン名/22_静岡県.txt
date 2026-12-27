@@ -21,7 +21,7 @@
 菊川市	city.kikugawa.shizuoka.jp
 伊豆の国市	city.izunokuni.shizuoka.jp
 牧之原市	city.makinohara.shizuoka.jp
-東伊豆町	town.higashiizu.shizuoka.jp
+#東伊豆町	town.higashiizu.shizuoka.jp
 河津町	town.kawazu.shizuoka.jp
 南伊豆町	town.minamiizu.shizuoka.jp
 松崎町	town.matsuzaki.shizuoka.jp
@@ -32,4 +32,4 @@
 #小山町	town.oyama.shizuoka.jp
 吉田町	town.yoshida.shizuoka.jp
 川根本町	town.kawanehon.shizuoka.jp
-#森町	town.mori.shizuoka.jp
+森町	town.morimachi.shizuoka.jp

@@ -106,7 +106,7 @@
 増毛町	town.mashike.hokkaido.jp
 小平町	town.obira.hokkaido.jp
 #苫前町	town.tomamae.hokkaido.jp
-羽幌町	town.haboro.hokkaido.jp
+#羽幌町	town.haboro.hokkaido.jp
 #初山別村	vill.shosambetsu.hokkaido.jp
 遠別町	town.embetsu.hokkaido.jp
 #天塩町	town.teshio.hokkaido.jp
@@ -158,7 +158,7 @@
 中札内村	vill.nakasatsunai.hokkaido.jp
 #更別村	vill.sarabetsu.hokkaido.jp
 大樹町	town.taiki.hokkaido.jp
-広尾町	town.hiroo.hokkaido.jp
+#広尾町	town.hiroo.hokkaido.jp
 #幕別町	town.makubetsu.hokkaido.jp
 池田町	town.ikeda.hokkaido.jp
 #豊頃町	town.toyokoro.hokkaido.jp

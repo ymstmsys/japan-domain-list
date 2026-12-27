@@ -1,5 +1,5 @@
 徳島市	www.city.tokushima.tokushima.jp
-鳴門市	www.city.naruto.tokushima.jp
+鳴門市	www.city.naruto.lg.jp
 小松島市	www.city.komatsushima.lg.jp
 阿南市	www.city.anan.tokushima.jp
 吉野川市	www.city.yoshinogawa.lg.jp
@@ -18,7 +18,7 @@
 松茂町	www.town.matsushige.tokushima.jp
 北島町	www.town.kitajima.lg.jp
 藍住町	www.town.aizumi.lg.jp
-板野町	www.town.itano.tokushima.jp
+板野町	www.town.itano.lg.jp
 上板町	www.townkamiita.jp
 つるぎ町	www.town.tokushima-tsurugi.lg.jp
 東みよし町	www.town.higashimiyoshi.lg.jp

@@ -14,7 +14,7 @@
 田野町	tanocho.jp
 安田町	www.town.yasuda.kochi.jp
 北川村	www.kitagawamura.jp
-馬路村	www.yuzu.or.jp
+馬路村	vill.umaji.lg.jp
 芸西村	www.vill.geisei.kochi.jp
 本山町	www.town.motoyama.kochi.jp
 大豊町	www.town.otoyo.kochi.jp
@@ -25,7 +25,7 @@
 中土佐町	www.town.nakatosa.lg.jp
 佐川町	www.town.sakawa.lg.jp
 越知町	www.town.ochi.kochi.jp
-梼原町	www.town.yusuhara.kochi.jp
+梼原町	www.town.yusuhara.lg.jp
 日高村	www.vill.hidaka.kochi.jp
 津野町	town.kochi-tsuno.lg.jp
 四万十町	www.town.shimanto.lg.jp

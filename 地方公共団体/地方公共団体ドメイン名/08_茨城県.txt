@@ -30,7 +30,7 @@
 #鉾田市	city.hokota.ibaraki.jp
 #つくばみらい市	city.tsukubamirai.ibaraki.jp
 小美玉市	city.omitama.ibaraki.jp
-茨城町	town.ibaraki.ibaraki.jp
+#茨城町	town.ibaraki.ibaraki.jp
 #大洗町	town.ooarai.ibaraki.jp
 城里町	town.shirosato.ibaraki.jp
 東海村	vill.tokai.ibaraki.jp

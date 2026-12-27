@@ -19,7 +19,7 @@
 大江町	www.town.oe.yamagata.jp
 大石田町	www.town.oishida.yamagata.jp
 金山町	www.town.kaneyama.yamagata.jp
-最上町	mogami.tv
+最上町	town.mogami.lg.jp
 舟形町	www.town.funagata.yamagata.jp
 真室川町	www.town.mamurogawa.yamagata.jp
 大蔵村	www.vill.ohkura.yamagata.jp

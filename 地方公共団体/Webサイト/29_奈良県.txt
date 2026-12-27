@@ -9,7 +9,7 @@
 生駒市	www.city.ikoma.lg.jp
 香芝市	www.city.kashiba.lg.jp
 葛城市	www.city.katsuragi.nara.jp
-宇陀市	www.city.uda.nara.jp
+宇陀市	www.city.uda.lg.jp
 山添村	www.vill.yamazoe.nara.jp
 平群町	www.town.heguri.nara.jp
 三郷町	www.town.sango.nara.jp
@@ -21,7 +21,7 @@
 曽爾村	www.vill.soni.nara.jp
 御杖村	www.vill.mitsue.nara.jp
 高取町	www.town.takatori.nara.jp
-明日香村	asukamura.jp
+明日香村	www.asukamura.jp
 上牧町	www.town.kanmaki.nara.jp
 王寺町	www.town.oji.nara.jp
 広陵町	www.town.koryo.nara.jp
@@ -34,6 +34,6 @@
 野迫川村	www.vill.nosegawa.nara.jp
 十津川村	www.vill.totsukawa.lg.jp
 下北山村	www.vill.shimokitayama.nara.jp
-上北山村	vill.kamikitayama.nara.jp
+上北山村	www.vill.kamikitayama.nara.jp
 川上村	www.vill.kawakami.nara.jp
-東吉野村	www.vill.higashiyoshino.nara.jp
+東吉野村	vill.higashiyoshino.nara.jp

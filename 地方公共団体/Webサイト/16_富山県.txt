@@ -1,10 +1,10 @@
-富山市	www.city.toyama.toyama.jp
+富山市	www.city.toyama.lg.jp
 高岡市	www.city.takaoka.toyama.jp
 魚津市	www.city.uozu.toyama.jp
 氷見市	www.city.himi.toyama.jp
 滑川市	www.city.namerikawa.toyama.jp
 黒部市	www.city.kurobe.toyama.jp
-砺波市	www.city.tonami.toyama.jp
+砺波市	www.city.tonami.lg.jp
 小矢部市	www.city.oyabe.toyama.jp
 南砺市	www.city.nanto.toyama.jp
 射水市	www.city.imizu.toyama.jp

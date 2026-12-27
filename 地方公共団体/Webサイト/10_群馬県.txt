@@ -11,11 +11,11 @@
 安中市	www.city.annaka.lg.jp
 みどり市	www.city.midori.gunma.jp
 榛東村	www.vill.shinto.gunma.jp
-吉岡町	www.town.yoshioka.gunma.jp
+吉岡町	www.town.yoshioka.lg.jp
 上野村	www.uenomura.jp
 神流町	www.town.kanna.gunma.jp
 下仁田町	www.town.shimonita.lg.jp
-南牧村	www.nanmoku.ne.jp
+南牧村	nanmoku.ne.jp
 甘楽町	www.town.kanra.lg.jp
 中之条町	www.town.nakanojo.gunma.jp
 長野原町	www.town.naganohara.gunma.jp

@@ -9,7 +9,7 @@
 向日市	www.city.muko.kyoto.jp
 長岡京市	www.city.nagaokakyo.lg.jp
 八幡市	www.city.yawata.kyoto.jp
-京田辺市	www.kyotanabe.jp
+京田辺市	www.city.kyotanabe.lg.jp
 京丹後市	www.city.kyotango.lg.jp
 南丹市	www.city.nantan.kyoto.jp
 木津川市	www.city.kizugawa.lg.jp
