@@ -11,14 +11,14 @@
 3066	ＪＢイレブン	www.jb11.co.jp
 3346	ヒロタグループホールディングス	hirotaghd.com
 3384	アークコア	arkcore.co.jp
-3419	アートグリーン	www.artgreen.co.jp
+3419	アートグリーン	artgreen.co.jp
 3442	ＭＩＥコーポレーション	www.mie-corp.jp
 3504	丸八ホールディングス	www.maruhachi.co.jp
 3670	協立情報通信	www.kccnet.co.jp
 3739	コムシード	www.commseed.net
 3775	ガイアックス	www.gaiax.co.jp
 377A	エージェントＩＧホールディングス	a-gent.co.jp
-3808	オーケーウェブ	okwave.co.jp
+3808	オーケーウェブ	okweb.co.jp
 391A	山忠	www.yamachuu.co.jp
 418A	ウリドキ	uridoki.co.jp
 5075	アップコン	www.upcon.co.jp
@@ -27,7 +27,7 @@
 5343	ニッコー	www.nikko-company.co.jp
 5386	鶴弥	www.try110.com
 5530	日本システムバンク	www.syb.co.jp
-5607	中央可鍛工業	www.chuokatan.co.jp
+5607	中央可鍛工業	chuokatan.co.jp
 5979	カネソウ	www.kaneso.co.jp
 6025	日本ＰＣサービス	www.j-pcs.jp
 6111	旭精機工業	www.asahiseiki-mfg.co.jp

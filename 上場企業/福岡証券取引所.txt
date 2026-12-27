@@ -1,6 +1,6 @@
 1771	日本乾溜工業	www.kanryu.co.jp
 1999	サイタホールディングス	www.saita-hd.co.jp
-2058	ヒガシマル	www.k-higashimaru.co.jp
+2058	ヒガシマル	k-higashimaru.co.jp
 231A	Ｃｒｏｓｓ Ｅホールディングス	cross-e-hd.co.jp
 242A	リプライオリティ	www.repriority.co.jp
 272A	グリーンクロスホールディングス	green-cross-hd.co.jp

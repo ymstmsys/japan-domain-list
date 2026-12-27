@@ -52,7 +52,7 @@
 155A	情報戦略テクノロジー	www.is-tech.co.jp
 156A	マテリアルグループ	materialgroup.jp
 157A	グリーンモンスター	greenmonster.co.jp
-1605	ＩＮＰＥＸ	www.inpex.co.jp
+1605	ＩＮＰＥＸ	www.inpex.com
 160A	アズパートナーズ	www.as-partners.co.jp
 1662	石油資源開発	www.japex.co.jp
 1663	Ｋ＆Ｏエナジーグループ	www.k-and-o-energy.co.jp
@@ -91,7 +91,7 @@
 1801	大成建設	www.taisei.co.jp
 1802	大林組	www.obayashi.co.jp
 1803	清水建設	www.shimz.co.jp
-1807	佐藤渡辺	www.watanabesato.co.jp
+1807	佐藤渡辺	watanabesato.co.jp
 1808	長谷工コーポレーション	www.haseko.co.jp
 1810	松井建設	www.matsui-ken.co.jp
 1811	錢高組	www.zenitaka.co.jp
@@ -162,7 +162,7 @@
 1960	サンテック	www.suntec-sec.co.jp
 1961	三機工業	www.sanki.co.jp
 1963	日揮ホールディングス	www.jgc.com
-1964	中外炉工業	chugai.co.jp
+1964	中外炉工業	www.chugai.co.jp
 1965	テクノ菱和	www.techno-ryowa.co.jp
 1966	高田工業所	www.takada.co.jp
 1967	ヤマト	www.yamato-se.co.jp
@@ -180,7 +180,7 @@
 198A	ＰｏｓｔＰｒｉｍｅ	corp.postprime.com
 1992	神田通信機	www.kandt.co.jp
 1994	高橋カーテンウォール工業	t-cw.co.jp
-1997	暁飯島工業	eazima.co.jp
+1997	暁飯島工業	www.eazima.co.jp
 2001	ニップン	www.nippn.co.jp
 2002	日清製粉グループ本社	www.nisshin.com
 2003	日東富士製粉	www.nittofuji.co.jp
@@ -190,7 +190,7 @@
 2055	日和産業	www.nichiwasangyo.co.jp
 205A	ロゴスホールディングス	logos-holdings.jp
 2060	フィード・ワン	www.feed-one.co.jp
-206A	ＰＲＩＳＭ　ＢｉｏＬａｂ	ir.prismbiolab.com
+206A	ＰＲＩＳＭ　ＢｉｏＬａｂ	prismbiolab.com
 208A	構造計画研究所ホールディングス	www.kke-hd.co.jp
 2108	ニッテン	www.nitten.co.jp
 2109	ＤＭ三井製糖	www.msdm-hd.com
@@ -201,7 +201,7 @@
 2120	ＬＩＦＵＬＬ	lifull.com
 2121	ＭＩＸＩ	mixi.co.jp
 2122	インタースペース	www.interspace.ne.jp
-2124	ジェイエイシーリクルートメント	corp.jac-recruitment.jp
+2124	ジェイエイシーリクルートメント	www.jacgroup.com
 2127	日本Ｍ＆Ａセンターホールディングス	www.nihon-ma.co.jp
 212A	フィットイージー	fiteasy.co.jp
 2130	メンバーズ	www.members.co.jp
@@ -213,7 +213,7 @@
 2148	アイティメディア	corp.itmedia.co.jp
 2152	幼児活動研究会	www.youji.co.jp
 2153	Ｅ・Ｊホールディングス	www.ej-hds.co.jp
-2154	オープンアップグループ	www.openupgroup.co.jp
+2154	オープンアップグループ	openupgroup.co.jp
 2156	セーラー広告	www.saylor.co.jp
 2157	コシダカホールディングス	www.koshidakaholdings.co.jp
 2158	ＦＲＯＮＴＥＯ	www.fronteo.com
@@ -228,7 +228,7 @@
 2175	エス・エム・エス	www.bm-sms.co.jp
 2179	成学社	www.kaisei-group.co.jp
 2181	パーソルホールディングス	www.persol-group.co.jp
-2183	リニカル	www.linical.co.jp
+2183	リニカル	www.linical.com
 2185	シイエム・シイ	www.cmc.co.jp
 2186	ソーバル	www.sobal.co.jp
 218A	Ｌｉｂｅｒａｗａｒｅ	liberaware.co.jp
@@ -257,7 +257,7 @@
 2264	森永乳業	www.morinagamilk.co.jp
 2266	六甲バター	www.qbb.co.jp
 2267	ヤクルト本社	www.yakult.co.jp
-2268	Ｂ－Ｒ　サーティワン　アイスクリーム	www.31ice.co.jp
+2268	Ｂ－Ｒ　サーティワン　アイスクリーム	www.br31.jp
 2269	明治ホールディングス	www.meiji.com
 2270	雪印メグミルク	www.meg-snow.com
 2281	プリマハム	www.primaham.co.jp
@@ -270,7 +270,7 @@
 2293	滝沢ハム	www.takizawaham.co.jp
 2294	柿安本店	www.kakiyasuhonten.co.jp
 2296	伊藤ハム米久ホールディングス	www.itoham-yonekyu-holdings.com
-2300	きょくとう	www.cl-kyokuto.co.jp
+2300	きょくとう	k-cleaning.jp
 2301	学情	company.gakujo.ne.jp
 2303	ドーン	www.dawn-corp.co.jp
 2304	ＣＳＳホールディングス	www.css-holdings.jp
@@ -313,7 +313,7 @@
 2388	ウェッジホールディングス	www.wedge-hd.com
 2391	プラネット	www.planet-van.co.jp
 2393	日本ケアサプライ	www.caresupply.co.jp
-2395	新日本科学	www.snbl.co.jp
+2395	新日本科学	snbl.com
 2404	鉄人化ホールディングス	www.tetsujin.ne.jp
 2408	ＫＧ情報	www.kg-net.co.jp
 2410	キャリアデザインセンター	cdc.type.jp
@@ -328,7 +328,7 @@
 2429	ワールドホールディングス	world-hd.co.jp
 2432	ディー・エヌ・エー	dena.com
 2433	博報堂ＤＹホールディングス	www.hakuhodody-holdings.co.jp
-2435	シダー	www.cedar-web.com
+2435	シダー	www.cedar-group.co.jp
 2436	共同ピーアール	www.kyodo-pr.co.jp
 2437	Ｓｈｉｎｗａ　Ｗｉｓｅ　Ｈｏｌｄｉｎｇｓ	www.shinwa-wise.com
 2438	アスカネット	www.asukanet.co.jp
@@ -341,7 +341,7 @@
 245A	ＩＮＧＳ	ingsinc.co.jp
 2461	ファンコミュニケーションズ	www.fancs.com
 2462	ライク	www.like-gr.co.jp
-2464	Ａｏｂａ‐ＢＢＴ	www.bbt757.com
+2464	Ａｏｂａ‐ＢＢＴ	aoba-bbt.com
 2469	ヒビノ	www.hibino.co.jp
 246A	アスア	www.asua.ne.jp
 2471	エスプール	www.spool.co.jp
@@ -349,13 +349,13 @@
 2477	手間いらず	www.temairazu.co.jp
 2479	ジェイテック	www.j-tec-cor.co.jp
 247A	Ａｉロボティクス	ai-robotics.co.jp
-2480	システム・ロケーション	www.slc.jp
+2480	システム・ロケーション	slc.jp
 2481	タウンニュース社	www.townnews.co.jp
 2483	翻訳センター	www.honyakuctr.com
 2484	出前館	corporate.demae-can.co.jp
 2485	ティア	www.tear.co.jp
 2488	ＪＴＰ	www.jtp.co.jp
-2489	アドウェイズ	www.adways.net
+2489	アドウェイズ	adways.net
 248A	キッズスター	www.kidsstar.co.jp
 2491	バリューコマース	www.valuecommerce.co.jp
 2492	インフォマート	www.infomart.co.jp
@@ -379,7 +379,7 @@
 2586	フルッタフルッタ	www.frutafruta.com
 2587	サントリービバレッジ＆フード	www.suntory.co.jp
 2588	プレミアムウォーターホールディングス	premiumwater-hd.co.jp
-2590	ダイドーグループホールディングス	www.dydo-ghd.co.jp
+2590	ダイドーグループホールディングス	holdings.dydo.co.jp
 2593	伊藤園	www.itoen.co.jp
 2594	キーコーヒー	www.keycoffee.co.jp
 2597	ユニカフェ	www.unicafe.com
@@ -390,7 +390,7 @@
 261A	日水コン	www.nissuicon.co.jp
 262A	インターメスティック	www.zoff.com
 264A	Ｓｃｈｏｏ	corp.schoo.jp
-2652	まんだらけ	mandarake.co.jp
+2652	まんだらけ	www.mandarake.co.jp
 2653	イオン九州	www.aeon-kyushu.info
 2654	アスモ	www.asmo1.co.jp
 2656	ベクターホールディングス	corp.vector.co.jp
@@ -443,10 +443,10 @@
 2764	ひらまつ	www.hiramatsu.co.jp
 2767	円谷フィールズホールディングス	www.tsuburaya-fields.co.jp
 2768	双日	www.sojitz.com
-2769	ヴィレッジヴァンガードコーポレーション	corp.village-v.co.jp
+2769	ヴィレッジヴァンガードコーポレーション	village-v.co.jp
 276A	ククレブ・アドバイザーズ	ccreb.jp
 2776	新都ホールディングス	www.shintohd.co.jp
-2778	パレモ・ホールディングス	www.palemo.co.jp
+2778	パレモ・ホールディングス	palemo.co.jp
 277A	グロービング	globe-ing.com
 2780	コメ兵ホールディングス	komehyohds.com
 2782	セリア	www.seria-group.com
@@ -477,7 +477,7 @@
 2819	エバラ食品工業	www.ebarafoods.com
 281A	インフォメティス	www.informetis.com
 2820	やまみ	www.yamami.co.jp
-2831	はごろもフーズ	corp.hagoromofoods.co.jp
+2831	はごろもフーズ	www.hagoromofoods.co.jp
 285A	キオクシアホールディングス	www.kioxia-holdings.com
 286A	ユカリア	eucalia.jp
 2871	ニチレイ	www.nichirei.co.jp
@@ -499,18 +499,18 @@
 2904	一正蒲鉾	www.ichimasa.co.jp
 2907	あじかん	www.ahjikan.co.jp
 2908	フジッコ	www.fujicco.co.jp
-290A	Ｓｙｎｓｐｅｃｔｉｖｅ	synspective.com
+290A	Ｓｙｎｓｐｅｃｔｉｖｅ	www.synspective.com
 2910	ロック・フィールド	www.rockfield.co.jp
 2911	旭松食品	www.asahimatsu.co.jp
 2914	日本たばこ産業	www.jti.co.jp
 2915	ケンコーマヨネーズ	www.kenkomayo.co.jp
 2916	仙波糖化工業	www.sembatohka.co.jp
-2917	大森屋	www.ohmoriya.com
+2917	大森屋	ohmoriya-inc.co.jp
 2918	わらべや日洋ホールディングス	www.warabeya.co.jp
 291A	リスキル	www.recurrent.jp
 2922	なとり	www.natori.co.jp
 2923	サトウ食品	www.satosyokuhin.co.jp
-2924	イフジ産業	ifuji.co.jp
+2924	イフジ産業	www.ifuji.co.jp
 2926	篠崎屋	shinozakiya.com
 2927	ＡＦＣ－ＨＤアムスライフサイエンス	www.ams-life.co.jp
 2929	ファーマフーズ	www.pharmafoods.co.jp
@@ -566,13 +566,13 @@
 3040	ソリトンシステムズ	www.soliton.co.jp
 3041	ビューティカダンホールディングス	www.beauty-kadan.co.jp
 3042	セキュアヴェイル	www.secuavail.com
-3045	カワサキ	www.kawasaki-corp.co.jp
+3045	カワサキ	kawasaki-corp.co.jp
 3046	ジンズホールディングス	jinsholdings.com
 3048	ビックカメラ	www.biccamera.co.jp
 304A	フォルシア	www.forcia.com
 3050	ＤＣＭホールディングス	www.dcm-hldgs.co.jp
 3053	ペッパーフードサービス	www.pepper-fs.co.jp
-3054	ハイパー	www.hyperpc.co.jp
+3054	ハイパー	hyperpc.co.jp
 3058	三洋堂ホールディングス	ir.sanyodo.co.jp
 3059	ヒラキ	company.hiraki.co.jp
 3063	ジェイグループホールディングス	www.jgroup.jp
@@ -614,7 +614,7 @@
 3123	サイボー	saibo.co.jp
 3131	シンデン・ハイテックス	www.shinden.co.jp
 3132	マクニカホールディングス	holdings.macnica.co.jp
-3133	海帆	www.kaihan.co.jp
+3133	海帆	kaihan.co.jp
 3134	Ｈａｍｅｅ	hamee.co.jp
 3135	マーケットエンタープライズ	www.marketenterprise.co.jp
 3137	ファンデリー	www.fundely.co.jp
@@ -623,7 +623,7 @@
 3140	ＢＲＵＮＯ	bruno-inc.com
 3143	オーウイル	owill.co.jp
 3148	クリエイトＳＤホールディングス	www.createsdhd.co.jp
-3150	グリムス	www.gremz.co.jp
+3150	グリムス	www.grems.co.jp
 3151	バイタルケーエスケー・ホールディングス	www.vitalksk.co.jp
 3153	八洲電機	www.yashimadenki.co.jp
 3154	メディアスホールディングス	www.medius.co.jp
@@ -634,8 +634,8 @@
 3161	アゼアス	www.azearth.co.jp
 3166	ＯＣＨＩホールディングス	www.ochiholdings.co.jp
 3167	ＴＯＫＡＩホールディングス	www.tokaiholdings.co.jp
-3168	ＭＥＲＦ	www.kurotani.co.jp
-3169	ミサワ	www.unico-fan.co.jp
+3168	ＭＥＲＦ	www.merf.co.jp
+3169	ミサワ	www.misawa-corp.co.jp
 3172	ティーライフ	www.tealifeir.com
 3173	Ｃｏｍｉｎｉｘ	www.cominix.jp
 3174	ハピネス・アンド・ディ	www.happiness-d.co.jp
@@ -645,7 +645,7 @@
 3178	チムニー	www.chimney.co.jp
 3179	シュッピン	www.syuppin.co.jp
 3180	ビューティガレージ	www.beautygarage.co.jp
-3181	買取王国	www.okoku.jp
+3181	買取王国	okoku.co.jp
 3182	オイシックス	www.oisix.co.jp
 3183	ウイン・パートナーズ	www.win-partners.co.jp
 3184	ＩＣＤＡホールディングス	www.icda.jp
@@ -658,7 +658,7 @@
 3192	白鳩	www.shirohato.co.jp
 3193	エターナルホスピタリティグループ	eternal-hospitality.co.jp
 3195	ジェネレーションパス	www.genepa.com
-3196	ホットランドホールディングス	www.hotland.co.jp
+3196	ホットランドホールディングス	hotland.co.jp
 3197	すかいらーくホールディングス	corp.skylark.co.jp
 3199	綿半ホールディングス	watahan.co.jp
 319A	技術承継機構	ngt-g.com
@@ -673,7 +673,7 @@
 3231	野村不動産ホールディングス	www.nomura-re-hd.co.jp
 3232	三重交通グループホールディングス	holdings.sanco.co.jp
 3236	プロパスト	www.properst.co.jp
-3237	イントランス	www.intrance.jp
+3237	イントランス	intrance.jp
 3238	セントラル総合開発	central-gd.co.jp
 323A	フライヤー	corp.flierinc.com
 3241	ウィル	www.wills.co.jp
@@ -735,17 +735,17 @@
 3387	クリエイト・レストランツ・ホールディングス	www.createrestaurants.com
 3388	明治電機工業	www.meijidenki.co.jp
 338A	ＺｅｎｍｕＴｅｃｈ	zenmutech.com
-3391	ツルハホールディングス	www.tsuruha-hd.com
+3391	ツルハホールディングス	www.tsuruha-hd.co.jp
 3392	デリカフーズホールディングス	www.delica.co.jp
 3393	スターティアホールディングス	www.startiaholdings.com
 3395	サンマルクホールディングス	www.saint-marc-hd.com
-3396	フェリシモ	felissimo.co.jp
+3396	フェリシモ	www.felissimo.co.jp
 3397	トリドールホールディングス	www.toridoll.com
 3399	丸千代山岡家	maruchiyo.yamaokaya.com
 339A	プログレス・テクノロジーズ　グループ	progresstech-group.jp
 3401	帝人	www.teijin.co.jp
 3402	東レ	www.toray.co.jp
-3405	クラレ	www.kuraray.co.jp
+3405	クラレ	www.kuraray.com
 3407	旭化成	www.asahi-kasei.com
 3409	北紡	www.ktbo.co.jp
 340A	ジグザグ	www.zig-zag.co.jp
@@ -767,7 +767,7 @@
 3437	特殊電極	www.tokuden.co.jp
 3439	三ツ知	www.mitsuchi.co.jp
 343A	ＩＡＣＥトラベル	www.iace.co.jp
-3440	日創グループ	www.nissogroup.com
+3440	日創グループ	nissogroup.com
 3441	山王	www.sanno.co.jp
 3443	川田テクノロジーズ	www.kawada.jp
 3444	菊池製作所	www.kikuchiseisakusho.co.jp
@@ -786,7 +786,7 @@
 3475	グッドコムアセット	www.goodcomasset.co.jp
 3477	フォーライフ	www.forlifeand.com
 3479	ＴＫＰ	www.tkp.jp
-3482	ロードスターキャピタル	loadstarcapital.com
+3482	ロードスターキャピタル	www.loadstarcapital.com
 3484	イノベーションホールディングス	www.ihd.co.jp
 3486	グローバル・リンク・マネジメント	www.global-link-m.com
 3489	フェイスネットワーク	faithnetwork.co.jp
@@ -800,8 +800,8 @@
 350A	デジタルグリッド	www.digitalgrid.com
 3512	日本フエルト	www.felt.co.jp
 3513	イチカワ	www.ik-felt.co.jp
-3521	テルマー湯ホールディングス	www.econach.co.jp
-3524	日東製網	www.nittoseimo.co.jp
+3521	テルマー湯ホールディングス	thermae-yu-hd.co.jp
+3524	日東製網	nittoseimo.co.jp
 3529	アツギ	www.atsugi.co.jp
 352A	ＬＯＩＶＥ	loive.co.jp
 3536	アクサスホールディングス	www.axas-hd.jp
@@ -809,10 +809,10 @@
 3538	ウイルプラスホールディングス	www.willplus.co.jp
 3539	ＪＭホールディングス	jm-holdings.co.jp
 3542	ベガコーポレーション	www.vega-c.com
-3543	コメダホールディングス	www.komeda-holdings.co.jp
+3543	コメダホールディングス	komeda-holdings.co.jp
 3547	ユニシアホールディングス	unisia.co.jp
 3548	バロックジャパンリミテッド	www.baroque-global.com
-3549	クスリのアオキホールディングス	www.kusuri-aoki-hd.co.jp
+3549	クスリのアオキホールディングス	kusuri-aoki-hd.co.jp
 3550	スタジオアタオ	www.studioatao.jp
 3551	ダイニック	www.dynic.co.jp
 3553	共和レザー	www.kyowale.co.jp
@@ -828,7 +828,7 @@
 3566	ユニフォームネクスト	uniformnext.co.jp
 3569	セーレン	www.seiren.com
 3571	ソトー	sotoh.co.jp
-3577	東海染工	www.tokai-senko.co.jp
+3577	東海染工	tokai-senko.co.jp
 3580	小松マテーレ	www.komatsumatere.co.jp
 3583	オーベクス	www.aubex.co.jp
 3591	ワコールホールディングス	www.wacoalholdings.jp
@@ -844,7 +844,7 @@
 3624	アクセルマーク	www.axelmark.co.jp
 3625	テックファームホールディングス	www.techfirm-hd.com
 3626	ＴＩＳＩ	www.tisi.jp
-3627	テクミラホールディングス	www.jns.inc
+3627	テクミラホールディングス	www.tecmira.com
 3628	データホライゾン	www.dhorizon.co.jp
 3632	グリーホールディングス	hd.gree.net
 3633	ＧＭＯペパボ	pepabo.com
@@ -863,7 +863,7 @@
 3653	モルフォ	www.morphoinc.com
 3656	ＫＬａｂ	www.klab.com
 3657	ポールトゥウィンホールディングス	www.phd.inc
-3659	ネクソン	company.nexon.co.jp
+3659	ネクソン	www.nexon.co.jp
 365A	伊澤タオル	www.izawa-towel.com
 3660	アイスタイル	www.istyle.co.jp
 3661	エムアップホールディングス	m-upholdings.co.jp
@@ -872,7 +872,7 @@
 3664	ＷＩＺＥ	wize-inc.jp
 3665	エニグモ	enigmo.co.jp
 3667	ｅｎｉｓｈ	www.enish.jp
-3668	コロプラ	www.colopl.co.jp
+3668	コロプラ	colopl.co.jp
 366A	ウェルネス・コミュニケーションズ	wellcoms.jp
 3671	ソフトマックス	www.s-max.co.jp
 3672	オルトプラスホールディングス	holdings.altplus.co.jp
@@ -889,7 +889,7 @@
 3686	ディー・エル・イー	www.dle.jp
 3687	フィックスターズ	www.fixstars.com
 368A	北里	www.kitazato.co.jp
-3690	イルグルム	www.yrglm.co.jp
+3690	イルグルム	yrglm.co.jp
 3691	デジタルプラス	digital-plus.co.jp
 3692	ＦＦＲＩセキュリティ	www.ffri.jp
 3694	オプティム	www.optim.co.jp
@@ -951,7 +951,7 @@
 3834	朝日ネット	asahi-net.co.jp
 3835	ｅＢＡＳＥ	www.ebase.co.jp
 3836	アバントグループ	www.avantgroup.com
-3837	アドソル日進	www.adniss.jp
+3837	アドソル日進	adniss.jp
 3839	ＯＤＫソリューションズ	www.odk.co.jp
 3840	ヴィクトン	vixton.co.jp
 3841	ジーダット	www.jedat.co.jp
@@ -982,7 +982,7 @@
 3901	マークラインズ	www.marklines.com
 3903	ｇｕｍｉ	gu3.co.jp
 3904	カヤック	www.kayac.com
-3905	データセクション	www.datasection.co.jp
+3905	データセクション	www.datasection.com
 3907	シリコンスタジオ	www.siliconstudio.co.jp
 3908	コラボス	www.collabos.com
 3909	ショーケース	www.showcase-tv.com
@@ -1020,24 +1020,24 @@
 3945	スーパーバッグ	www.superbag.co.jp
 3946	トーモク	www.tomoku.co.jp
 3947	ダイナパック	www.dynapac-gr.co.jp
-3948	光ビジネスフォーム	www.hikaribf.co.jp
+3948	光ビジネスフォーム	hikaribf.co.jp
 3950	ザ・パック	www.thepack.co.jp
 3951	朝日印刷	www.asahi-pp.co.jp
 3953	大村紙業	www.ohmurashigyo.co.jp
 3954	昭和パックス	www.showa-paxxs.co.jp
 3955	イムラ	www.imura.co.jp
 3958	笹徳印刷	www.sasatoku.co.jp
-3962	チェンジホールディングス	www.change-jp.com
+3962	チェンジホールディングス	www.changeholdings.co.jp
 3963	シンクロ・フード	www.synchro-food.co.jp
 3964	オークネット	www.aucnet.co.jp
-3965	キャピタル・アセット・プランニング	www2.cap-net.co.jp
+3965	キャピタル・アセット・プランニング	www.cap-net.co.jp
 3967	エルテス	eltes.co.jp
 3968	セグエグループ	segue-g.jp
 3969	エイトレッド	www.atled.jp
 3970	イノベーション	www.innovation.co.jp
-3974	ＳＣＡＴ	www.tbcscat.jp
+3974	ＳＣＡＴ	www.scat.inc
 3976	シャノン	www.shanon.co.jp
-3979	うるる	www.uluru.biz
+3979	うるる	uluru.biz
 3981	ビーグリー	www.beaglee.com
 3983	オロ	www.oro.com
 3984	ユーザーローカル	www.userlocal.jp
@@ -1108,7 +1108,7 @@
 407A	ＵＮＩＣＯＮホールディングス	unicon-holdings.co.jp
 4082	第一稀元素化学工業	www.dkkk.co.jp
 4088	エア・ウォーター	www.awi.co.jp
-4091	日本酸素ホールディングス	www.nipponsanso-hd.co.jp
+4091	日本酸素ホールディングス	jp.nipponsanso.com
 4092	日本化学工業	www.nippon-chem.co.jp
 4093	東邦アセチレン	www.toho-ace.co.jp
 4094	日本化学産業	www.nihonkagakusangyo.co.jp
@@ -1141,7 +1141,7 @@
 4169	ＥＮＥＣＨＡＮＧＥ	enechange.co.jp
 416A	富士ユナイトホールディングス	www.fujiunited.com
 4170	Ｋａｉｚｅｎ　Ｐｌａｔｆｏｒｍ	kaizenplatform.co.jp
-4172	Ｈｉクラテス	www.towa-hi-sys.co.jp
+4172	Ｈｉクラテス	hi-crates.co.jp
 4174	アピリッツ	appirits.com
 4175	ｃｏｌｙ	colyinc.com
 4176	ココナラ	coconala.co.jp
@@ -1158,7 +1158,7 @@
 4192	スパイダープラス	spiderplus.co.jp
 4193	ファブリカホールディングス	www.fabrica-hd.co.jp
 4194	ビジョナル	www.visional.inc
-4196	ネオマーケティング	neo-m.jp
+4196	ネオマーケティング	corp.neo-m.jp
 4197	アスマーク	www.asmarq.co.jp
 4198	テンダ	www.tenda.co.jp
 4199	ワンダープラネット	wonderpla.net
@@ -1167,7 +1167,7 @@
 4204	積水化学工業	www.sekisui.co.jp
 4205	日本ゼオン	www.zeon.co.jp
 4206	アイカ工業	www.aica.co.jp
-4208	ＵＢＥ	www.ube.co.jp
+4208	ＵＢＥ	www.ube.com
 4212	積水樹脂	www.sekisuijushi.co.jp
 4216	旭有機材	www.asahi-yukizai.co.jp
 4218	ニチバン	www.nichiban.co.jp
@@ -1177,7 +1177,7 @@
 4222	児玉化学工業	www.kodama-chemical.co.jp
 4224	ロンシール工業	www.lonseal.co.jp
 4228	積水化成品工業	www.sekisuikasei.com
-4229	群栄化学工業	gunei-chemical.co.jp
+4229	群栄化学工業	www.gunei-chemical.co.jp
 4231	タイガースポリマー	tigers.jp
 4234	サンエー化研	www.sun-a-kaken.co.jp
 4235	ウルトラファブリックス・ホールディングス	www.ultrafabricshd.co.jp
@@ -1194,20 +1194,20 @@
 4248	竹本容器	www.takemotokk.jp
 4249	森六	www.moriroku.co.jp
 4251	恵和	www.keiwa.co.jp
-4255	ＴＨＥＣＯＯ	hrmos.co
+4255	ＴＨＥＣＯＯ	thecoo.co.jp
 4256	サインド	cynd.co.jp
 4258	網屋	www.amiya.co.jp
 4259	エクサウィザーズ	exawizards.com
 4260	ハイブリッドテクノロジーズ	hybrid-technologies.co.jp
 4261	アジアクエスト	www.asia-quest.jp
 4262	ニフティライフスタイル	niftylifestyle.co.jp
-4263	サスメド	www.susmed.co.jp
+4263	サスメド	susmed.co.jp
 4264	セキュア	corp.secureinc.co.jp
 4265	Ｉｎｓｔｉｔｕｔｉｏｎ　ｆｏｒ　ａ　Ｇｌｏｂａｌ　Ｓｏｃｉｅｔｙ	i-globalsociety.com
 4270	ＢｅｅＸ	www.beex-inc.com
 4272	日本化薬	www.nipponkayaku.co.jp
-4274	細谷火工	www.hosoya-pyro.co.jp
-4275	カーリット	www.carlithd.co.jp
+4274	細谷火工	hosoya-pyro.co.jp
+4275	カーリット	www.carlit.co.jp
 4284	ソルクシーズ	www.solxyz.co.jp
 4286	ＣＬホールディングス	www.clholdings.co.jp
 4287	ジャストプランニング	www.justweb.co.jp
@@ -1215,13 +1215,13 @@
 428A	サイプレス・ホールディングス	www.cypress-holdings.co.jp
 4290	プレステージ・インターナショナル	www.prestigein.com
 4293	セプテーニ・ホールディングス	www.septeni-holdings.co.jp
-4299	ハイマックス	www.himacs.jp
+4299	ハイマックス	www.himacs.co.jp
 429A	テクセンドフォトマスク	www.photomask.com
 4301	アミューズ	www.amuse.co.jp
 4307	野村総合研究所	www.nri.com
 4308	Ｊストリーム	www.stream.co.jp
 4310	ドリームインキュベータ	www.dreamincubator.co.jp
-4317	レイ	ray.co.jp
+4317	レイ	www.ray.co.jp
 4318	クイック	919.jp
 431A	ユーソナー	usonar.co.jp
 4320	ＣＥホールディングス	www.ce-hd.co.jp
@@ -1283,14 +1283,14 @@
 4406	新日本理化	www.nj-chem.co.jp
 4409	東邦化学工業	toho-chem.co.jp
 4410	ハリマ化成グループ	www.harima.co.jp
-4412	サイエンスアーツ	www.buddycom.net
+4412	サイエンスアーツ	buddycom.net
 4413	ボードルア	www.baudroie.jp
 4414	フレクト	www.flect.co.jp
 4415	ブロードエンタープライズ	broad-e.co.jp
 4416	Ｔｒｕｅ　Ｄａｔａ	www.truedata.co.jp
 4417	グローバルセキュリティエキスパート	www.gsx.co.jp
 4418	ＪＤＳＣ	jdsc.ai
-4419	Ｆｉｎａｔｅｘｔホールディングス	hd.finatext.com
+4419	Ｆｉｎａｔｅｘｔホールディングス	finatext.com
 441A	ＮＥ	ne-inc.jp
 4420	イーソル	www.esol.co.jp
 4421	ディ・アイ・システム	www.di-system.co.jp
@@ -1312,14 +1312,14 @@
 4439	東名	www.toumei.co.jp
 4440	ヴィッツ	www.witz-inc.co.jp
 4441	トビラシステムズ	tobila.com
-4442	バルテス・ホールディングス	www.valtes.co.jp
+4442	バルテス・ホールディングス	www.valtes-hd.co.jp
 4443	Ｓａｎｓａｎ	jp.corp-sansan.com
 4444	インフォネットグループ	www.infonet-group.co.jp
 4445	リビン・テクノロジーズ	www.lvn.co.jp
 4446	Ｌｉｎｋ－Ｕグループ	link-u.group
 4447	ピー・ビーシステムズ	www.pbsystems.co.jp
 4448	ｋｕｂｅｌｌ	www.kubell.com
-4450	パワーソリューションズ	www.powersolutions.co.jp
+4450	パワーソリューションズ	powersolutions.co.jp
 4452	花王	www.kao.com
 4461	第一工業製薬	www.dks-web.co.jp
 4462	石原ケミカル	www.unicon.co.jp
@@ -1345,7 +1345,7 @@
 4491	コンピューターマネージメント	www.cmknet.co.jp
 4492	ゼネテック	www.genetec.co.jp
 4493	サイバーセキュリティクラウド	www.cscloud.co.jp
-4495	アイキューブドシステムズ	www.i3-systems.com
+4495	アイキューブドシステムズ	www.icubedsystems.com
 4496	コマースＯｎｅホールディングス	www.cm-one.jp
 4498	サイバートラスト	www.cybertrust.co.jp
 4499	Ｓｐｅｅｅ	speee.jp
@@ -1376,13 +1376,13 @@
 4552	ＪＣＲファーマ	www.jcrpharm.co.jp
 4553	東和薬品	www.towayakuhin.co.jp
 4554	富士製薬工業	www.fujipharma.jp
-4558	中京医薬品	www.chukyoiyakuhin.biz
+4558	中京医薬品	chukyoiyakuhin.co.jp
 4559	ゼリア新薬工業	www.zeria.co.jp
 4563	アンジェス	www.anges.co.jp
 4564	オンコセラピー・サイエンス	www.oncotherapy.co.jp
 4565	ネクセラファーマ	www.nxera.life
 4568	第一三共	www.daiichisankyo.co.jp
-4569	杏林製薬	www.kyorin-gr.co.jp
+4569	杏林製薬	www.kyorin-pharm.co.jp
 456A	ＨＵＭＡＮ　ＭＡＤＥ	humanmade.co.jp
 4570	免疫生物研究所	www.ibl-japan.co.jp
 4571	ＮＡＮＯホールディングス	www.nano-hd.com
@@ -1433,7 +1433,7 @@
 4641	アルプス技研	www.alpsgiken.co.jp
 4642	オリジナル設計	www.oec-solution.co.jp
 4644	イマジニア	www.imagineer.co.jp
-4645	市進ホールディングス	www.ichishin.jp
+4645	市進ホールディングス	ir.ichishin.co.jp
 464A	ＱＰＳホールディングス	qpshd.com
 4650	ＳＤエンターテイメント	sdentertainment.jp
 4651	サニックスホールディングス	hd.sanix.jp
@@ -1444,7 +1444,7 @@
 4664	アール・エス・シー	www.trsc.co.jp
 4665	ダスキン	www.duskin.co.jp
 4666	パーク２４	www.park24.co.jp
-4667	アイサンテクノロジー	aisan-corp.com
+4667	アイサンテクノロジー	www.aisantec.co.jp
 4668	明光ネットワークジャパン	www.meikonet.co.jp
 4671	ファルコホールディングス	www.falco-hd.co.jp
 4673	川崎地質	www.kge.co.jp
@@ -1479,7 +1479,7 @@
 472A	ミラティブ	www.mirrativ.co.jp
 4732	ユー・エス・エス	www.ussnet.co.jp
 4733	オービックビジネスコンサルタント	corp.obc.co.jp
-4735	京進	www.kyoshin.co.jp
+4735	京進	group.kyoshin.co.jp
 4736	日本ラッド	www.nippon-rad.co.jp
 4743	アイティフォー	www.itfor.co.jp
 4746	東計電算	www.toukei.co.jp
@@ -1494,7 +1494,7 @@
 4762	エックスネット	www.xnet.co.jp
 4763	クリーク・アンド・リバー社	www.cri.co.jp
 4765	ＳＢＩグローバルアセットマネジメント	www.sbiglobalam.co.jp
-4766	ピーエイ	www.pa-co-ltd.co.jp
+4766	ピーエイ	pa-co-ltd.co.jp
 4767	テー・オー・ダブリュー	tow.co.jp
 4768	大塚商会	www.otsuka-shokai.co.jp
 4769	ＩＣ	www.ic-net.co.jp
@@ -1502,7 +1502,7 @@
 4771	エフアンドエム	www.fmltd.co.jp
 4772	ＳＭ　ＥＮＴＥＲＴＡＩＮＭＥＮＴ　ＪＡＰＡＮ	smej.co.jp
 4776	サイボウズ	cybozu.co.jp
-4777	ガーラ	www.gala.jp
+4777	ガーラ	www.gala.biz
 477A	スタートライン	start-line.jp
 4783	ＮＣＤ	www.ncd.co.jp
 4784	ＧＭＯインターネット	internet.gmo
@@ -1536,9 +1536,9 @@
 485A	パワーエックス	power-x.jp
 4875	メディシノバ・インク	medicinova.jp
 4880	セルソース	www.cellsource.co.jp
-4881	ファンペップ	www.funpep.co.jp
+4881	ファンペップ	funpep.co.jp
 4882	ペルセウスプロテオミクス	www.ppmx.com
-4883	モダリス	www.modalistx.com
+4883	モダリス	modalistx.com
 4884	クリングルファーマ	www.kringle-pharma.com
 4885	室町ケミカル	www.muro-chem.co.jp
 4886	あすか製薬ホールディングス	www.aska-pharma-hd.co.jp
@@ -1549,7 +1549,7 @@
 4891	ティムス	www.tms-japan.co.jp
 4892	サイフューズ	www.cyfusebio.com
 4893	ノイルイミューン・バイオテック	www.noile-immune.com
-4894	クオリプス	cuorips.co.jp
+4894	クオリプス	www.cuorips.co.jp
 4896	ケイファーマ	www.kpharma.co.jp
 4901	富士フイルムホールディングス	holdings.fujifilm.com
 4902	コニカミノルタ	www.konicaminolta.com
@@ -1558,10 +1558,10 @@
 4914	高砂香料工業	www.takasago.com
 4918	アイビー化粧品	www.ivy.co.jp
 4919	ミルボン	www.milbon.com
-4920	日本色材工業研究所	www.shikizai.com
+4920	日本色材工業研究所	shikizai.com
 4922	コーセーホールディングス	koseholdings.co.jp
 4923	コタ	www.cota.co.jp
-4925	ハーバー研究所	www.haba.com
+4925	ハーバー研究所	haba.com
 4926	シーボン	www.cbon.co.jp
 4927	ポーラ・オルビスホールディングス	www.po-holdings.co.jp
 4928	ノエビアホールディングス	www.noevirholdings.co.jp
@@ -1579,10 +1579,10 @@
 4960	ケミプロ化成	www.chemipro.co.jp
 4966	上村工業	www.uyemura.co.jp
 4967	小林製薬	www.kobayashi.co.jp
-4968	荒川化学工業	www.arakawachem.co.jp
+4968	荒川化学工業	arakawachem.co.jp
 4970	東洋合成工業	www.toyogosei.co.jp
 4971	メック	www.mec-co.com
-4972	綜研化学	www.soken-ce.co.jp
+4972	綜研化学	www.sokenchem.com
 4973	日本高純度化学	www.netjpc.com
 4975	ＪＣＵ	www.jcu-i.com
 4976	東洋ドライルーブ	www.drilube.co.jp
@@ -1601,12 +1601,12 @@
 5010	日本精蝋	www.seiro.co.jp
 5011	ニチレキグループ	www.nichireki.co.jp
 5013	ユシロ	www.yushiro.co.jp
-5015	ビーピー・カストロール	www.bp.com
+5015	ビーピー・カストロール	www.castrol.com
 5016	ＪＸ金属	www.jx-nmm.com
 5018	ＭＯＲＥＳＣＯ	www.moresco.co.jp
 5019	出光興産	www.idemitsu.com
 5020	ＥＮＥＯＳホールディングス	www.hd.eneos.co.jp
-5021	コスモエネルギーホールディングス	ceh.cosmo-oil.co.jp
+5021	コスモエネルギーホールディングス	www.cosmo-energy.co.jp
 5025	マーキュリー	mcury.jp
 5026	トリプルアイズ	www.3-ize.jp
 5027	ＡｎｙＭｉｎｄ　Ｇｒｏｕｐ	anymindgroup.com
@@ -1619,7 +1619,7 @@
 5035	ＨＯＵＳＥＩ	www.housei-inc.com
 5036	日本ビジネスシステムズ	www.jbs.co.jp
 5038	ｅＷｅＬＬ	ewell.co.jp
-504A	イノバセル	www.innovacell.co.jp
+504A	イノバセル	innovacell.com
 505A	ギークリー	corp.geekly.co.jp
 5071	ヴィス	vis-produce.com
 5074	テスホールディングス	www.tess-hd.co.jp
@@ -1634,10 +1634,10 @@
 5122	オカモト	www.okamoto-inc.jp
 5125	ファインズ	e-tenki.co.jp
 5126	ポーターズ	www.porters.jp
-5129	ＦＩＸＥＲ	www.fixer.co.jp
+5129	ＦＩＸＥＲ	fixer.co.jp
 5131	リンカーズ	corp.linkers.net
 5132	ｐｌｕｓｚｅｒｏ	plus-zero.co.jp
-5133	テリロジーホールディングス	www.terilogy.com
+5133	テリロジーホールディングス	www.terilogy-hd.com
 5134	ＰＯＰＥＲ	poper.co
 5136	ｔｒｉｐｌａ	tripla.io
 5137	スマートドライブ	smartdrive.co.jp
@@ -1662,7 +1662,7 @@
 520A	ジェイファーマ	www.j-pharma.com
 5210	日本山村硝子	www.yamamura.co.jp
 5214	日本電気硝子	www.neg.co.jp
-5216	倉元製作所	kuramoto.co.jp
+5216	倉元製作所	www.kuramoto.co.jp
 5218	オハラ	www.ohara-inc.co.jp
 5232	住友大阪セメント	www.soc.co.jp
 5233	太平洋セメント	www.taiheiyo-cement.co.jp
@@ -1673,7 +1673,7 @@
 5243	ｎｏｔｅ	note.com
 5244	ｊｉｇ．ｊｐ	www.jig.jp
 5246	ＥＬＥＭＥＮＴＳ	elementsinc.jp
-5247	ＢＴＭ	www.b-tm.co.jp
+5247	ＢＴＭ	b-tm.co.jp
 5248	テクノロジーズ	technologies-group.co.jp
 5250	ＧＭＯプライム・ストラテジー	www.prime-strategy.co.jp
 5252	日本ナレッジ	www.know-net.co.jp
@@ -1689,32 +1689,32 @@
 5269	日本コンクリート工業	www.ncic.co.jp
 5271	トーヨーアサノ	www.toyoasano.co.jp
 5273	三谷セキサン	www.m-sekisan.co.jp
-5279	日本興業	nihon-kogyo.co.jp
+5279	日本興業	www.nihon-kogyo.co.jp
 5280	ヨシコン	www.yoshicon.co.jp
 5282	ジオスター	www.geostr.co.jp
 5283	高見澤	www.kk-takamisawa.co.jp
 5284	ヤマウホールディングス	www.yamau-holdings.co.jp
 5285	ヤマックス	www.yamax.co.jp
-5287	イトーヨーギョー	itoyogyo.co.jp
+5287	イトーヨーギョー	www.itoyogyo.co.jp
 5288	アジアパイルホールディングス	www.asiapile-hd.com
 5290	ベルテクスコーポレーション	www.vertex-grp.co.jp
 5301	東海カーボン	www.tokaicarbon.co.jp
-5302	日本カーボン	www.carbon.co.jp
+5302	日本カーボン	nippon-carbon.jp
 5304	ＳＥＣカーボン	sec-carbon.com
 5310	東洋炭素	www.toyotanso.co.jp
 5331	ノリタケ	www.noritake.co.jp
 5332	ＴＯＴＯ	jp.toto.com
 5333	ＮＧＫ	www.ngk.co.jp
-5334	日本特殊陶業	www.ngkntk.co.jp
+5334	日本特殊陶業	www.niterragroup.com
 5337	ダントーホールディングス	www.danto.co.jp
-5341	ＡＳＡＨＩ　ＥＩＴＯホールディングス	www.asahieito.co.jp
+5341	ＡＳＡＨＩ　ＥＩＴＯホールディングス	www.asahieito-holdings.co.jp
 5344	ＭＡＲＵＷＡ	www.maruwa-g.com
 5351	品川リフラ	www.shinagawa.co.jp
 5355	日本坩堝	www.rutsubo.com
 5356	美濃窯業	www.mino-ceramic.co.jp
 5357	ヨータイ	www.yotai.co.jp
 5363	東京窯業	www.tyk.co.jp
-5367	ニッカトー	nikkato.co.jp
+5367	ニッカトー	www.nikkato.co.jp
 5368	日本インシュレーション	www.jic-bestork.co.jp
 5380	新東	www.shintokawara.co.jp
 5381	マイポックス	www.mipox.co.jp
@@ -1728,7 +1728,7 @@
 5410	合同製鐵	www.godo-steel.co.jp
 5411	ＪＦＥホールディングス	www.jfe-holdings.co.jp
 5423	東京製鐵	www.tokyosteel.co.jp
-542A	ビタブリッドジャパン	vitabrid.co.jp
+542A	ビタブリッドジャパン	corporate.vitabrid.co.jp
 543A	ＡＲＣＨＩＯＮ	archion.co.jp
 5440	共英製鋼	www.kyoeisteel.co.jp
 5444	大和工業	www.yamatokogyo.co.jp
@@ -1776,12 +1776,12 @@
 5589	オートサーバー	www.autoserver.co.jp
 558A	ＳＱＵＥＥＺＥ	squeeze-inc.co.jp
 5590	ネットスターズ	www.netstars.co.jp
-5591	ＡＶＩＬＥＮ	corp.avilen.co.jp
+5591	ＡＶＩＬＥＮ	avilen.jp
 5592	くすりの窓口	kusurinomadoguchi.co.jp
 5597	ブルーイノベーション	www.blue-i.co.jp
 5599	Ｓ＆Ｊ	www.sandj.co.jp
 559A	梅乃宿酒造	www.umenoyado.com
-5602	栗本鐵工所	www.kurimoto.co.jp
+5602	栗本鐵工所	corp.kurimoto.co.jp
 5603	虹技	www.kogi.co.jp
 5609	日本鋳造	www.nipponchuzo.co.jp
 5612	日本鋳鉄管	www.nichu.co.jp
@@ -1794,7 +1794,7 @@
 5644	メタルアート	www.metalart.co.jp
 5658	日亜鋼業	www.nichiasteel.co.jp
 5659	日本精線	www.n-seisen.co.jp
-5695	パウダーテック	www.powder-tech.co.jp
+5695	パウダーテック	www.powdertech.co.jp
 5697	サンユウ	www.sanyu-cfs.co.jp
 5698	エンビプロ・ホールディングス	www.envipro.jp
 5699	イボキン	www.ibokin.co.jp
@@ -1805,7 +1805,7 @@
 5707	東邦亜鉛	www.toho-zinc.co.jp
 5711	三菱マテリアル	www.mmc.co.jp
 5713	住友金属鉱山	www.smm.co.jp
-5714	ＤＯＷＡホールディングス	www.dowa.co.jp
+5714	ＤＯＷＡホールディングス	hd.dowa.co.jp
 5715	古河機械金属	www.furukawakk.co.jp
 5721	エスクリプトエナジー	s-cryptoenergy.jp
 5724	アサカ理研	www.asaka.co.jp
@@ -1816,7 +1816,7 @@
 5753	日本伸銅	www.nippon-shindo.co.jp
 5757	ＣＫサンエツ	www.cksanetu.co.jp
 575A	前澤ホールディングス	maezawa-hd.co.jp
-5801	古河電気工業	www.furukawa.co.jp
+5801	古河電気工業	www.furukawaelectric.com
 5802	住友電気工業	sumitomoelectric.com
 5803	フジクラ	www.fujikura.co.jp
 5805	ＳＷＣＣ	www.swcc.co.jp
@@ -1838,12 +1838,12 @@
 584A	ＬｉＮＫＸ	www.linkx.dev
 5851	リョービ	www.ryobi-group.co.jp
 5852	アーレスティ	www.ahresty.co.jp
-5857	ＡＲＥホールディングス	www.asahiholdings.com
+5857	ＡＲＥホールディングス	www.are-holdings.com
 5858	ＳＴＧ	www.stgroup.jp
-5867	エスネットワークス	esnet.co.jp
+5867	エスネットワークス	www.esnet.co.jp
 5868	ロココ	www.rococo.co.jp
 5869	早稲田学習研究会	www.wasedazemi.com
-5870	ナルネットコミュニケーションズ	www.nal-mt.co.jp
+5870	ナルネットコミュニケーションズ	nal-mt.co.jp
 5871	ＳＯＬＩＺＥ　Ｈｏｌｄｉｎｇｓ	www.solize.com
 5884	クラダシ	corp.kuradashi.jp
 5885	ジーデップ・アドバンス	info.gdep.co.jp
@@ -1869,7 +1869,7 @@
 5929	三和ホールディングス	www.sanwa-hldgs.co.jp
 5930	文化シヤッター	www.bunka-s.co.jp
 5932	三協立山	www.st-grp.co.jp
-5933	アルインコ	www.alinco.co.jp
+5933	アルインコ	alinco.co.jp
 5936	東洋シヤッター	www.toyo-shutter.co.jp
 5938	ＬＩＸＩＬ	www.lixil.com
 5939	大谷工業	www.otanikogyo.com
@@ -1878,7 +1878,7 @@
 5941	中西製作所	www.nakanishi.co.jp
 5942	日本フイルコン	www.filcon.co.jp
 5943	ノーリツ	www.noritz.co.jp
-5945	天龍製鋸	tenryu-saw.com
+5945	天龍製鋸	www.tenryu-saw.com
 5946	長府製作所	www.chofu.co.jp
 5947	リンナイ	www.rinnai.co.jp
 5949	ユニプレス	www.unipres.co.jp
@@ -1898,7 +1898,7 @@
 5970	ジーテクト	www.g-tekt.jp
 5971	共和工業所	www.kyowakogyosyo.co.jp
 5973	トーアミ	www.toami.co.jp
-5974	中国工業	ckk-chugoku.co.jp
+5974	中国工業	www.ckk-chugoku.co.jp
 5975	東プレ	www.topre.co.jp
 5976	高周波熱錬	www.k-neturen.co.jp
 5981	東京製綱	www.tokyorope.co.jp
@@ -1907,7 +1907,7 @@
 5984	兼房	www.kanefusa.co.jp
 5985	サンコール	www.suncall.co.jp
 5986	モリテック　スチール	www.molitec.co.jp
-5987	オーネックス	www.onex.jp
+5987	オーネックス	www.onex.co.jp
 5988	パイオラックス	www.piolax.co.jp
 5989	エイチワン	www.h1-co.jp
 598A	チャットプラス	chatplus.jp
@@ -1933,7 +1933,7 @@
 6036	ＫｅｅＰｅｒ技研	keepergiken.co.jp
 6037	楽待	rakumachi.co.jp
 6038	イード	www.iid.co.jp
-6039	日本動物高度医療センター	www.jarmec.co.jp
+6039	日本動物高度医療センター	jarmec.co.jp
 603A	アイ・グリッド・ソリューションズ	igrid.co.jp
 6040	日本スキー場開発	www.nippon-ski.jp
 6042	ニッキ	www.nikkinet.co.jp
@@ -1983,7 +1983,7 @@
 6134	ＦＵＪＩ	www.fuji.co.jp
 6135	牧野フライス製作所	www.makino.co.jp
 6136	オーエスジー	www.osg.co.jp
-6137	小池酸素工業	www.koike-japan.com
+6137	小池酸素工業	koike-japan.com
 6138	ダイジェット工業	www.dijet.co.jp
 6140	旭ダイヤモンド工業	www.asahidia.co.jp
 6141	ＤＭＧ森精機	www.dmgmori.co.jp
@@ -2034,7 +2034,7 @@
 621A	オーディオストック	audiostock.co.jp
 6222	島精機製作所	www.shimaseiki.co.jp
 6223	西部技研	seibu-giken.com
-6224	ＪＲＣ	www.jrcnet.co.jp
+6224	ＪＲＣ	corp.jrcnet.co.jp
 6226	守谷輸送機工業	moriya-elevator.co.jp
 6227	ＡＩメカテック	www.ai-mech.com
 6228	ジェイ・イー・ティ	www.globaljet.jp
@@ -2053,7 +2053,7 @@
 6245	ヒラノテクシード	www.hirano-tec.co.jp
 6246	テクノスマート	www.technosmart.co.jp
 6247	日阪製作所	www.hisaka.co.jp
-6248	横田製作所	www.aquadevice.com
+6248	横田製作所	aquadevice.com
 6249	ゲームカードホールディングス	www.gc-holdings.co.jp
 6250	やまびこ	www.yamabiko-corp.co.jp
 6254	野村マイクロ・サイエンス	www.nomura-nms.co.jp
@@ -2063,14 +2063,14 @@
 625A	Ｓｋｙｆａｌｌ	skyfall.co.jp
 6262	ＰＥＧＡＳＵＳ	www.pegasus.co.jp
 6264	マルマエ	www.marumae.com
-6265	コンバム	convum.co.jp
+6265	コンバム	www.convum.co.jp
 6266	タツモ	tazmo.co.jp
 6267	ゼネラルパッカー	www.general-packer.co.jp
 6268	ナブテスコ	www.nabtesco.com
 6269	三井海洋開発	www.modec.com
 6272	レオン自動機	www.rheon.com
 6273	ＳＭＣ	www.smcworld.com
-6276	シリウスビジョン	siriusvision.jp
+6276	シリウスビジョン	siriusvision.co.jp
 6277	ホソカワミクロン	www.hosokawamicron.co.jp
 6278	ユニオンツール	www.uniontool.co.jp
 6279	瑞光	www.zuiko.co.jp
@@ -2124,7 +2124,7 @@
 6357	三精テクノロジーズ	www.sansei-technologies.com
 6358	酒井重工業	www.sakainet.co.jp
 6360	東京自働機械製作所	www.tam-tokyo.co.jp
-6361	荏原製作所	www.ebara.co.jp
+6361	荏原製作所	www.ebara.com
 6363	酉島製作所	www.torishima.co.jp
 6364	ＡＩＲＭＡＮ	www.airman.co.jp
 6365	電業社機械製作所	www.dmw.co.jp
@@ -2132,7 +2132,7 @@
 6367	ダイキン工業	www.daikin.co.jp
 6368	オルガノ	www.organo.co.jp
 6369	トーヨーカネツ	www.toyokanetsu.co.jp
-6370	栗田工業	www.kurita.co.jp
+6370	栗田工業	www.kurita-water.com
 6371	椿本チエイン	www.tsubakimoto.jp
 6376	日機装	www.nikkiso.co.jp
 6378	木村化工機	www.kcpc.co.jp
@@ -2167,7 +2167,7 @@
 6428	オーイズミ	oizumi.co.jp
 642A	キューデンホールディングス	www.kyudenhd.co.jp
 6430	ダイコク電機	www.daikoku.co.jp
-6432	竹内製作所	www.takeuchi-mfg.co.jp
+6432	竹内製作所	www.takeuchi-japan.com
 6433	ヒーハイスト	www.hephaist.co.jp
 6436	アマノ	www.amano.co.jp
 6440	ＪＵＫＩ	www.juki.co.jp
@@ -2208,7 +2208,7 @@
 6496	中北製作所	www.nakakita-s.co.jp
 6497	ハマイ	www.hamai-net.com
 6498	キッツ	www.kitz.co.jp
-6501	日立製作所	www.hitachi.co.jp
+6501	日立製作所	www.hitachi.com
 6503	三菱電機	www.mitsubishielectric.co.jp
 6504	富士電機	www.fujielectric.co.jp
 6505	東洋電機製造	www.toyodenki.co.jp
@@ -2234,7 +2234,7 @@
 6539	ＭＳ－Ｊａｐａｎ	company.jmsc.co.jp
 653A	ＭａｂＧｅｎｅｓｉｓ	mabgenesis.com
 6540	船場	www.semba1008.co.jp
-6543	日宣	www.nissenad.co.jp
+6543	日宣	nissenad.co.jp
 6544	ジャパンエレベーターサービスホールディングス	www.jes24.co.jp
 6545	インターネットインフィニティー	iif.jp
 6546	フルテック	www.fulltech1963.com
@@ -2248,7 +2248,7 @@
 6557	ＡＩＡＩグループ	aiai-group.co.jp
 6558	クックビズ	corp.cookbiz.co.jp
 6560	エル・ティー・エス	lt-s.jp
-6561	ＨＡＮＡＴＯＵＲ　ＪＡＰＡＮ	www.hanatourjapan.jp
+6561	ＨＡＮＡＴＯＵＲ　ＪＡＰＡＮ	hanatourjapan.jp
 6562	ジーニー	geniee.co.jp
 6563	みらいワークス	mirai-works.co.jp
 6564	ミダックホールディングス	www.midac.jp
@@ -2258,8 +2258,8 @@
 6570	共和コーポレーション	www.kyowa-corp.co.jp
 6571	キュービーネットホールディングス	www.qbnet.jp
 6572	オープングループ	open-group.co.jp
-6573	ＣＲＡＶＩＡ	agilemedia.jp
-6574	コンヴァノ	www.convano.com
+6573	ＣＲＡＶＩＡ	cravia.jp
+6574	コンヴァノ	convano.com
 6577	ベストワンドットコム	www.best1cruise-corp.info
 6578	コレックホールディングス	www.correc.co.jp
 6579	ログリー	corp.logly.co.jp
@@ -2302,7 +2302,7 @@
 6648	かわでん	www.kawaden.co.jp
 664A	ＴＯＫＩＵＭ	corp.tokium.jp
 6651	日東工業	www.nito.co.jp
-6652	ＩＤＥＣ	jp.idec.com
+6652	ＩＤＥＣ	www.idec.com
 6653	正興電機製作所	www.seiko-denki.co.jp
 6654	不二電機工業	www.fujidk.co.jp
 6656	インスペック	www.inspec21.com
@@ -2322,8 +2322,8 @@
 6694	ズーム	ir.zoom.co.jp
 6696	トラース・オン・プロダクト	www.traas.co.jp
 6699	ダイヤモンドエレクトリックホールディングス	www.diaelec-hd.co.jp
-6701	日本電気	jpn.nec.com
-6702	富士通	www.fujitsu.com
+6701	日本電気	group.nec
+6702	富士通	global.fujitsu
 6703	沖電気工業	www.oki.com
 6706	電気興業	denkikogyo.co.jp
 6707	サンケン電気	www.sanken-ele.co.jp
@@ -2352,13 +2352,13 @@
 6758	ソニーグループ	www.sony.com
 6762	ＴＤＫ	www.tdk.com
 6763	帝国通信工業	www.noble-j.co.jp
-6768	タムラ製作所	www.tamura-ss.co.jp
+6768	タムラ製作所	www.tamuracorp.com
 6769	ザインエレクトロニクス	www.thine.co.jp
 6770	アルプスアルパイン	www.alpsalpine.com
 6771	池上通信機	www.ikegami.co.jp
 6772	東京コスモス電機	www.tocos-j.co.jp
 6775	ＴＢグループ	www.tb-group.co.jp
-6776	天昇電気工業	www.tensho-plastic.co.jp
+6776	天昇電気工業	tensho-plastic.co.jp
 6777	ｓａｎｔｅｃ　Ｈｏｌｄｉｎｇｓ	www.santec.com
 6778	アルチザネットワークス	www.artiza.co.jp
 6779	日本電波工業	www.ndk.com
@@ -2378,7 +2378,7 @@
 6810	マクセル	www.maxell.co.jp
 6814	古野電気	www.furuno.co.jp
 6817	スミダコーポレーション	www.sumida.com
-6819	伊豆シャボテンリゾート	www.izu-sr.co.jp
+6819	伊豆シャボテンリゾート	izu-sr.co.jp
 6820	アイコム	www.icom.co.jp
 6822	大井電気	www.ooi.co.jp
 6823	リオン	www.rion.co.jp
@@ -2400,13 +2400,13 @@
 6855	日本電子材料	www.jem-net.co.jp
 6856	堀場製作所	www.horiba.com
 6857	アドバンテスト	www.advantest.com
-6858	小野測器	www.onosokki.co.jp
+6858	小野測器	www.onosokki.com
 6859	エスペック	www.espec.co.jp
 6861	キーエンス	www.keyence.co.jp
 6862	ミナトホールディングス	www.minato.co.jp
 6863	ニレコ	www.nireco.jp
 6864	エヌエフホールディングス	nfhd.co.jp
-6866	日置電機	www.hioki.co.jp
+6866	日置電機	www.hioki.com
 6867	リーダー電子	www.leader.co.jp
 6869	シスメックス	www.sysmex.co.jp
 6870	日本フェンオール	www.fenwal.co.jp
@@ -2423,7 +2423,7 @@
 6899	ＡＳＴＩ	www.asti.co.jp
 6902	デンソー	www.denso.com
 6904	原田工業	www.harada.com
-6905	コーセル	www.cosel.co.jp
+6905	コーセル	www.cosel.com
 6907	ジオマテック	www.geomatec.co.jp
 6908	イリソ電子工業	www.irisoele.com
 6912	菊水ホールディングス	kikusui-holdings.co.jp
@@ -2432,7 +2432,7 @@
 6918	アバールデータ	www.avaldata.co.jp
 6919	ケル	www.kel.jp
 6920	レーザーテック	www.lasertec.co.jp
-6923	スタンレー電気	www.stanley.co.jp
+6923	スタンレー電気	www.stanley-electric.com
 6925	ウシオ電機	www.ushio.co.jp
 6926	岡谷電機産業	www.okayaelec.co.jp
 6927	ヘリオス　テクノ　ホールディング	www.heliostec-hd.co.jp
@@ -2441,7 +2441,7 @@
 6932	遠藤照明	www.endo-lighting.co.jp
 6941	山一電機	www.yamaichi.co.jp
 6942	ソフィアホールディングス	www.sophia.com
-6943	ＮＫＫスイッチズ	www.nkkswitches.co.jp
+6943	ＮＫＫスイッチズ	nkkswitches.co.jp
 6946	日本アビオニクス	www.avio.co.jp
 6947	図研	www.zuken.co.jp
 6951	日本電子	www.jeol.co.jp
@@ -2481,7 +2481,7 @@
 7018	内海造船	www.naikaizosen.co.jp
 7021	ニッチツ	www.nitchitsu.co.jp
 7022	サノヤスホールディングス	www.sanoyas.co.jp
-7030	スプリックス	sprix.jp
+7030	スプリックス	sprix.inc
 7031	インバウンドテック	www.inboundtech.co.jp
 7033	マネジメントソリューションズ	www.msols.com
 7034	プロレド・パートナーズ	www.prored-p.com
@@ -2490,7 +2490,7 @@
 7037	テノ．ホールディングス	www.teno.co.jp
 7038	フロンティア・マネジメント	www.frontier-mgmt.com
 7039	ブリッジインターナショナルグループ	bridge-g.com
-7040	サン・ライフホールディング	www.sunlife.jp
+7040	サン・ライフホールディング	sunlife-hd.jp
 7041	ＣＲＧホールディングス	www.crgh.co.jp
 7042	アクセスグループ・ホールディングス	www.access-t.co.jp
 7043	アルー	www.alue.co.jp
@@ -2503,7 +2503,7 @@
 7057	エヌ・シー・エヌ	www.ncn-se.co.jp
 7058	共栄セキュリティーサービス	www.kyoei-ss.co.jp
 7059	コプロ・ホールディングス	www.copro-h.co.jp
-7060	ギークス	geechs.com
+7060	ギークス	www.geechs.com
 7061	日本ホスピスホールディングス	www.jhospice.co.jp
 7062	フレアス	fureasu.jp
 7063	Ｂｉｒｄｍａｎ	birdman.tokyo
@@ -2516,7 +2516,7 @@
 7071	アンビスホールディングス	www.amvis.com
 7072	インティメート・マージャー	corp.intimatemerger.com
 7073	ジェイック	www.jaic-g.com
-7074	トゥエンティーフォーセブンホールディングス	247group.co.jp
+7074	トゥエンティーフォーセブンホールディングス	247-sports.jp
 7075	ＱＬＳホールディングス	qlshd.co.jp
 7077	ＡＬｉＮＫインターネット	www.alink.ne.jp
 7078	ＩＮＣＬＵＳＩＶＥ　Ｈｏｌｄｉｎｇｓ	inclusive.co.jp
@@ -2533,7 +2533,7 @@
 7093	アディッシュ	www.adish.co.jp
 7094	ＮｅｘＴｏｎｅ	www.nex-tone.co.jp
 7095	Ｍａｃｂｅｅ　Ｐｌａｎｅｔ	macbee-planet.com
-7096	ステムセル研究所	www.stemcell.co.jp
+7096	ステムセル研究所	stemcell.co.jp
 7097	さくらさくプラス	www.sakurasakuplus.jp
 7102	日本車輌製造	www.n-sharyo.co.jp
 7110	クラシコム	kurashi.com
@@ -2551,7 +2551,7 @@
 7130	ヤマエグループホールディングス	www.yamaegroup-hd.co.jp
 7131	のむら産業	www.nomurasangyo.co.jp
 7133	ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ	www.hyuga-primary.care
-7134	アップガレージグループ	www.croooober.co.jp
+7134	アップガレージグループ	www.upgarage-g.co.jp
 7135	ジャパンクラフトホールディングス	www.jcraft-hd.co.jp
 7138	ＴＯＲＩＣＯ	www.torico-corp.com
 7140	ペットゴー	corp.petgo.jp
@@ -2585,7 +2585,7 @@
 7208	カネミツ	kanemitsu.co.jp
 7211	三菱自動車工業	www.mitsubishi-motors.com
 7212	エフテック	www.ftech.co.jp
-7213	レシップホールディングス	www.lecip.co.jp
+7213	レシップホールディングス	www.lecip.com
 7214	ＧＭＢ	www.gmb.jp
 7215	ファルテック	faltec.co.jp
 7217	テイン	www.tein.co.jp
@@ -2601,7 +2601,7 @@
 7236	ティラド	www.trad.co.jp
 7238	曙ブレーキ工業	www.akebono-brake.com
 7239	タチエス	www.tachi-s.co.jp
-7241	フタバ産業	www.futabasangyo.com
+7241	フタバ産業	futabasangyo.com
 7242	カヤバ	www.kyb.co.jp
 7244	市光工業	www.ichikoh.com
 7245	大同メタル工業	www.daidometal.com
@@ -2621,7 +2621,7 @@
 7272	ヤマハ発動機	global.yamaha-motor.com
 7273	イクヨ	www.ikuyo194.co.jp
 7276	小糸製作所	www.koito.co.jp
-7277	ＴＢＫ	www.tbk-jp.com
+7277	ＴＢＫ	tbk-jp.com
 7278	エクセディ	www.exedy.com
 7279	ハイレックスコーポレーション	www.hi-lex.co.jp
 7280	ミツバ	www.mitsuba.co.jp
@@ -2670,7 +2670,7 @@
 7371	Ｚｅｎｋｅｎ	www.zenken.co.jp
 7372	デコルテ・ホールディングス	www.decollte.co.jp
 7373	アイドマ・ホールディングス	www.aidma-hd.jp
-7374	コンフィデンス・インターワークス	confidence-inc.jp
+7374	コンフィデンス・インターワークス	ciw.jp
 7375	リファインバースグループ	r-inverse.com
 7376	ＢＣＣ	www.e-bcc.jp
 7377	ＤＮホールディングス	www.dcne.co.jp
@@ -2679,12 +2679,12 @@
 7381	ＣＣＩグループ	www.ccig.co.jp
 7383	ネットプロテクションズホールディングス	corp.netprotections.com
 7384	プロクレアホールディングス	www.procrea-hd.co.jp
-7388	ＦＰパートナー	fpp.jp
+7388	ＦＰパートナー	www.fpp.jp
 7389	あいちフィナンシャルグループ	www.aichi-fg.co.jp
 7399	ナンシン	www.nansin.co.jp
 7409	ＡｅｒｏＥｄｇｅ	aeroedge.co.jp
 7412	アトム	www.atom-corp.co.jp
-7413	創健社	www.sokensha.co.jp
+7413	創健社	sokensha.co.jp
 7414	小野建	www.onoken.co.jp
 7416	はるやまホールディングス	www.haruyama.co.jp
 7417	南陽	www.nanyo.co.jp
@@ -2698,9 +2698,9 @@
 7435	ナ・デックス	www.nadex.co.jp
 7438	コンドーテック	www.kondotec.co.jp
 7442	中山福	www.nakayamafuku.co.jp
-7443	横浜魚類	www.yokohamagyorui.co.jp
+7443	横浜魚類	yokohamagyorui.co.jp
 7444	ハリマ共和物産	www.harimakb.co.jp
-7446	東北化学薬品	www.t-kagaku.co.jp
+7446	東北化学薬品	t-kagaku.co.jp
 7447	ナガイレーベン	www.nagaileben.co.jp
 7453	良品計画	www.ryohin-keikaku.jp
 7456	松田産業	www.matsuda-sangyo.co.jp
@@ -2715,7 +2715,7 @@
 7472	鳥羽洋行	www.toba.co.jp
 7475	アルビス	www.albis.co.jp
 7476	アズワン	www.as-1.co.jp
-7477	ムラキ	muraki.co.jp
+7477	ムラキ	muraki.jp
 7480	スズデン	www.suzuden.co.jp
 7481	尾家産業	www.oie.co.jp
 7482	シモジマ	www.shimojima.co.jp
@@ -2753,7 +2753,7 @@
 7550	ゼンショーホールディングス	www.zensho.co.jp
 7551	ウェッズ	www.weds.co.jp
 7552	ハピネット	happinet.co.jp
-7554	幸楽苑	hd.kourakuen.co.jp
+7554	幸楽苑	www.kourakuen.co.jp
 7555	大田花き	otakaki.co.jp
 7561	ハークスレイホールディングス	www.hurxley.co.jp
 7562	安楽亭	www.anrakutei.co.jp
@@ -2769,7 +2769,7 @@
 7590	タカショー	takasho.co.jp
 7593	ＶＴホールディングス	www.vt-holdings.co.jp
 7595	アルゴグラフィックス	corp.argo-graph.co.jp
-7596	魚力	www.uoriki.co.jp
+7596	魚力	uoriki.co.jp
 7599	ＩＤＯＭ	221616.com
 7600	日本エム・ディ・エム	www.jmdm.co.jp
 7601	ポプラ	www.poplar-cvs.co.jp
@@ -2788,7 +2788,7 @@
 7616	コロワイド	www.colowide.co.jp
 7619	田中商事	www.tanakashoji.co.jp
 7621	うかい	www.ukai.co.jp
-7624	ＮａＩＴＯ	www.naito.net
+7624	ＮａＩＴＯ	naito.net
 7625	グローバルダイニング	www.global-dining.com
 7628	オーハシテクニカ	www.ohashi.co.jp
 7630	壱番屋	www.ichibanya.co.jp
@@ -2821,32 +2821,32 @@
 7701	島津製作所	www.shimadzu.co.jp
 7702	ＪＭＳ	www.jms.cc
 7707	プレシジョン・システム・サイエンス	www.pss.co.jp
-7711	助川電気工業	www.sukegawadenki.co.jp
+7711	助川電気工業	sukegawadenki.co.jp
 7713	シグマ光機	www.sigma-koki.com
 7715	長野計器	www.naganokeiki.co.jp
 7716	ナカニシ	www.nakanishi-inc.jp
 7717	ブイ・テクノロジー	www.vtec.co.jp
-7719	東京衡機	www.tksnet.co.jp
+7719	東京衡機	tk100.jp
 7721	東京計器	www.tokyokeiki.jp
 7722	国際計測器	www.kokusaikk.co.jp
 7723	愛知時計電機	www.aichitokei.co.jp
 7725	インターアクション	www.inter-action.co.jp
-7726	黒田精工	www.kuroda-precision.co.jp
+7726	黒田精工	kurodaprecision.com
 7727	オーバル	www.oval.co.jp
-7729	東京精密	www.accretech.jp
-7730	マニー	www.mani.co.jp
+7729	東京精密	www.accretech.com
+7730	マニー	mani.co.jp
 7731	ニコン	www.jp.nikon.com
 7733	オリンパス	www.olympus.co.jp
 7734	理研計器	www.rikenkeiki.co.jp
 7735	ＳＣＲＥＥＮホールディングス	www.screen.co.jp
-7740	タムロン	www.tamron.co.jp
+7740	タムロン	www.tamron.com
 7741	ＨＯＹＡ	www.hoya.com
 7743	シード	www.seed.co.jp
 7744	ノーリツ鋼機	www.noritsu.co.jp
 7745	Ａ＆Ｄホロンホールディングス	andholon.com
 7746	岡本硝子	ogc-jp.com
-7747	朝日インテック	asahi.irbridge.com
-7749	メディキット	www.medikit.co.jp
+7747	朝日インテック	www.asahi-intecc.co.jp
+7749	メディキット	medikit.co.jp
 7751	キヤノン	global.canon
 7752	リコー	jp.ricoh.com
 7760	ＩＭＶ	we-are-imv.com
@@ -2874,7 +2874,7 @@
 7807	幸和製作所	kowa-seisakusho.co.jp
 7808	シー・エス・ランバー	www.c-s-lumber.co.jp
 7809	壽屋	company.kotobukiya.co.jp
-7810	クロスフォー	www.crossfor.com
+7810	クロスフォー	crossfor.co.jp
 7811	中本パックス	www.npacks.co.jp
 7812	クレステック	www.crestec.co.jp
 7813	プラッツ	www.platz-ltd.co.jp
@@ -2913,7 +2913,7 @@
 7871	フクビ化学工業	www.fukuvi.co.jp
 7872	エステールホールディングス	www.estelle.co.jp
 7874	レック	www.lecinc.co.jp
-7875	竹田ｉＰホールディングス	www.takeda-prn.co.jp
+7875	竹田ｉＰホールディングス	www.takedaip-hd.co.jp
 7877	永大化工	www.eidaikako.co.jp
 7878	光・彩	www.kohsai-qq.co.jp
 7879	ノダ	www.noda-co.jp
@@ -2921,7 +2921,7 @@
 7885	タカノ	www.takano-net.co.jp
 7886	ヤマト　モビリティ　＆　Ｍｆｇ．	www.yamato-in.co.jp
 7887	南海プライウッド	www.nankaiplywood.co.jp
-7888	三光合成	ir.sankogosei.co.jp
+7888	三光合成	www.sankogosei.co.jp
 7893	プロネクサス	www.pronexus.co.jp
 7896	セブン工業	www.seven-gr.co.jp
 7897	ホクシン	www.hokushinmdf.jp
@@ -2930,7 +2930,7 @@
 7902	ソノコム	www.sonocom.co.jp
 7906	ヨネックス	www.yonex.co.jp
 7908	きもと	www.kimoto.co.jp
-7911	ＴＯＰＰＡＮホールディングス	www.toppan.co.jp
+7911	ＴＯＰＰＡＮホールディングス	www.holdings.toppan.com
 7912	大日本印刷	www.dnp.co.jp
 7914	共同印刷	www.kyodoprinting.co.jp
 7915	ＮＩＳＳＨＡ	www.nissha.com
@@ -2940,7 +2940,7 @@
 7919	野崎印刷紙業	www.nozakiinsatu.co.jp
 7921	ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ	www.takara-company.co.jp
 7927	ムトー精工	www.muto.co.jp
-7928	旭化学工業	asahikagakukogyo.co.jp
+7928	旭化学工業	www.asahikagakukogyo.co.jp
 7931	未来工業	www.mirai.co.jp
 7932	ニッピ	www.nippi-inc.co.jp
 7936	アシックス	corp.asics.com
@@ -2972,7 +2972,7 @@
 7980	重松製作所	www.sts-japan.com
 7981	タカラスタンダード	www.takara-standard.co.jp
 7983	ミロク	www.miroku-jp.com
-7984	コクヨ	www.kokuyo.co.jp
+7984	コクヨ	www.kokuyo.com
 7986	日本アイ・エス・ケイ	www.king-ind.co.jp
 7987	ナカバヤシ	www.nakabayashi.co.jp
 7988	ニフコ	www.nifco.com
@@ -3001,12 +3001,12 @@
 8023	ＤＡＩＫＯ　ＸＴＥＣＨ	www.daiko-xtech.co.jp
 8025	ツカモトコーポレーション	www.tsukamoto.co.jp
 8029	ルックホールディングス	www.look-holdings.jp
-8030	中央魚類	www.marunaka-net.co.jp
+8030	中央魚類	www.chuogyorui.com
 8031	三井物産	www.mitsui.com
 8032	日本紙パルプ商事	www.kamipa.co.jp
 8035	東京エレクトロン	www.tel.co.jp
 8037	カメイ	www.kamei.co.jp
-8039	築地魚市場	tsukiji-uoichiba.co.jp
+8039	築地魚市場	www.tsukiji-uoichiba.co.jp
 8040	東京ソワール	www.soir.co.jp
 8041	ＯＵＧホールディングス	www.oug.co.jp
 8043	スターゼン	www.starzen.co.jp
@@ -3047,7 +3047,7 @@
 8104	クワザワホールディングス	www.kuwazawa-hd.co.jp
 8105	Ｂｉｔｃｏｉｎ　Ｊａｐａｎ	www.hotta-marusho.co.jp
 8107	キムラタン	www.kimuratan.co.jp
-8111	ゴールドウイン	corp.goldwin.co.jp
+8111	ゴールドウイン	about.goldwin.co.jp
 8113	ユニ・チャーム	www.unicharm.co.jp
 8115	ムーンバット	www.moonbat.co.jp
 8117	中央自動車工業	www.central-auto.co.jp
@@ -3079,7 +3079,7 @@
 8158	ソーダニッカ	www.sodanikka.co.jp
 8159	立花エレテック	www.tachibana.co.jp
 8160	木曽路	www.kisoji.co.jp
-8163	ＳＲＳホールディングス	srs-holdings.co.jp
+8163	ＳＲＳホールディングス	srsholdings.com
 8165	千趣会	www.senshukai.co.jp
 8166	タカキュー	online.taka-q.jp
 8167	リテールパートナーズ	retailpartners.co.jp
@@ -3092,7 +3092,7 @@
 8198	マックスバリュ東海	www.mv-tokai.co.jp
 8200	リンガーハット	www.ringerhut.co.jp
 8202	ラオックスホールディングス	www.laox.co.jp
-8203	ＭｒＭａｘＨＤ	www.mrmax.co.jp
+8203	ＭｒＭａｘＨＤ	mrmax.co.jp
 8207	テンアライド	www.teng.co.jp
 8214	ＡＯＫＩホールディングス	ir.aoki-hd.co.jp
 8217	オークワ	www.okuwa.net
@@ -3103,7 +3103,7 @@
 8227	しまむら	www.shimamura.gr.jp
 8230	はせがわ	corp.hasegawa.jp
 8233	高島屋	www.takashimaya.co.jp
-8237	松屋	www2.matsuya.com
+8237	松屋	www.matsuya.com
 8242	エイチ・ツー・オー　リテイリング	www.h2o-retailing.co.jp
 8244	近鉄百貨店	www.d-kintetsu.co.jp
 8247	大和	www.daiwa-dp.co.jp
@@ -3125,7 +3125,7 @@
 8304	あおぞら銀行	www.aozorabank.co.jp
 8306	三菱ＵＦＪフィナンシャル・グループ	www.mufg.jp
 8308	りそなホールディングス	www.resona-gr.co.jp
-8309	三井住友トラストグループ	www.smth.jp
+8309	三井住友トラストグループ	www.smtg.jp
 8316	三井住友フィナンシャルグループ	www.smfg.co.jp
 8331	千葉銀行	www.chibabank.co.jp
 8334	群馬銀行	www.gunmabank.co.jp
@@ -3227,7 +3227,7 @@
 8769	アドバンテッジリスクマネジメント	www.armg.jp
 8771	イー・ギャランティ	www.eguarantee.co.jp
 8772	アサックス	www.asax.co.jp
-8783	ａｂｃ	www.gfa.co.jp
+8783	ａｂｃ	abc-chain.com
 8789	フィンテック　グローバル	www.fgi.co.jp
 8793	ＮＥＣキャピタルソリューション	www.necap.co.jp
 8795	Ｔ＆Ｄホールディングス	www.td-holdings.co.jp
@@ -3275,8 +3275,8 @@
 8938	グローム・ホールディングス	www.glome-holdings.com
 8944	ランドビジネス	www.lbca.co.jp
 8945	サンネクスタグループ	www.sunnexta.co.jp
-8946	ＡＳＩＡＮ　ＳＴＡＲ	www.asian.co.jp
-8995	誠建設工業	www.makoto-gr.com
+8946	ＡＳＩＡＮ　ＳＴＡＲ	asian-star.net
+8995	誠建設工業	makoto-gr.com
 8996	ハウスフリーダム	www.housefreedom.co.jp
 8999	グランディハウス	www.grandy.co.jp
 9001	東武鉄道	www.tobu.co.jp
@@ -3306,7 +3306,7 @@
 9041	近鉄グループホールディングス	www.kintetsu-g-hd.co.jp
 9042	阪急阪神ホールディングス	www.hankyu-hanshin.co.jp
 9044	ＮＡＮＫＡＩ	www.nankai.co.jp
-9045	京阪ホールディングス	www.keihan-holdings.co.jp
+9045	京阪ホールディングス	www.keihan.co.jp
 9046	神戸電鉄	www.shintetsu.co.jp
 9048	名古屋鉄道	www.meitetsu.co.jp
 9049	京福電気鉄道	www.keifuku.co.jp
@@ -3334,7 +3334,7 @@
 9104	商船三井	www.mol.co.jp
 9107	川崎汽船	www.kline.co.jp
 9110	ＮＳユナイテッド海運	www.nsuship.co.jp
-9115	明海グループ	www.meiji-shipping.com
+9115	明海グループ	www.meiji-group.com
 9119	飯野海運	www.iino.co.jp
 9127	玉井商船	www.tamaiship.co.jp
 9130	共栄タンカー	www.kyoeitanker.co.jp
@@ -3363,7 +3363,7 @@
 9214	Ｒｅｃｏｖｅｒｙ　Ｉｎｔｅｒｎａｔｉｏｎａｌ	www.recovery-group.co.jp
 9215	ＣａＳｙ	corp.casy.co.jp
 9216	ビーウィズ	www.bewith.net
-9218	メンタルヘルステクノロジーズ	mh-tec.co.jp
+9218	メンタルヘルステクノロジーズ	www.mh-tec.co.jp
 9219	ギックス	www.gixo.jp
 9220	エフビー介護サービス	fb-kaigo.co.jp
 9221	フルハシＥＰＯ	www.fuluhashi.co.jp
@@ -3390,13 +3390,13 @@
 9253	スローガン	www.slogan.jp
 9254	ラバブルマーケティンググループ	lmg.co.jp
 9256	サクシード	www.succeed-corp.jp
-9257	ＹＣＰホールディングス（グローバル）リミテッド　ＪＤＲ	ycp.com
+9257	ＹＣＰホールディングス（グローバル）リミテッド　ＪＤＲ	corporate.ycp.com
 9258	ＣＳ－Ｃ	s-cs-c.com
 9259	タカヨシホールディングス	takayoshi-inc.com
 9262	シルバーライフ	www.silver-life.co.jp
 9264	ポエック	www.puequ.co.jp
 9265	ヤマシタヘルスケアホールディングス	www.yhchd.co.jp
-9267	Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ	www.genky.co.jp
+9267	Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ	genky.co.jp
 9268	オプティマスグループ	www.optimusgroup.co.jp
 9270	バリュエンスホールディングス	www.valuence.inc
 9271	和心	www.wagokoro.co.jp
@@ -3411,7 +3411,7 @@
 9304	澁澤倉庫	www.shibusawa.co.jp
 9305	ヤマタネ	www.yamatane.co.jp
 9306	東陽倉庫	www.toyo-logistics.co.jp
-9307	杉村倉庫	www.sugimura-wh.co.jp
+9307	杉村倉庫	sugimura-wh.co.jp
 9308	乾汽船	www.inui.co.jp
 9310	日本トランスシティ	www.trancy.co.jp
 9311	アサガミ	www.asagami.co.jp
@@ -3437,8 +3437,8 @@
 9345	ビズメイツ	www.bizmates.co.jp
 9346	ココルポート	www.cocorport.co.jp
 9347	日本管財ホールディングス	www.nkanzaihd.co.jp
-9348	ｉｓｐａｃｅ	ir.ispace-inc.com
-9351	東洋埠頭	toyofuto.co.jp
+9348	ｉｓｐａｃｅ	www.ispace-inc.com
+9351	東洋埠頭	www.toyofuto.co.jp
 9353	櫻島埠頭	www.sakurajima-futo.co.jp
 9355	リンコーコーポレーション	www.rinko.co.jp
 9360	鈴与シンワート	www.shinwart.co.jp
@@ -3446,7 +3446,7 @@
 9362	兵機海運	www.hyoki.co.jp
 9363	大運	www.daiunex.co.jp
 9364	上組	www.kamigumi.co.jp
-9365	トレーディア	www.tradia.co.jp
+9365	トレーディア	tradia.co.jp
 9366	サンリツ	www.srt.co.jp
 9367	大東港運	www.daito-koun.co.jp
 9368	キムラユニティー	www.kimura-unity.co.jp
@@ -3455,7 +3455,7 @@
 9380	東海運	www.azumaship.co.jp
 9381	エーアイテイー	www.ait-jp.com
 9385	ショーエイコーポレーション	www.shoei-corp.co.jp
-9399	ビート・ホールディングス・リミテッド	beatholdings.com
+9399	ビート・ホールディングス・リミテッド	www.beatholdings.com
 9401	ＴＢＳホールディングス	www.tbsholdings.co.jp
 9404	日本テレビホールディングス	www.ntvhd.co.jp
 9405	朝日放送グループホールディングス	corp.asahi.co.jp
@@ -3472,7 +3472,7 @@
 9423	フォーバル・リアルストレート	www.realstraight.co.jp
 9424	日本通信	www.j-com.co.jp
 9425	ＲｅＹｕｕ　Ｊａｐａｎ	www.reyuu-japan.com
-9428	クロップス	www.crops.ne.jp
+9428	クロップス	www.crops.co.jp
 9432	ＮＴＴ	group.ntt
 9433	ＫＤＤＩ	www.kddi.com
 9434	ソフトバンク	www.softbank.jp
@@ -3484,12 +3484,12 @@
 9444	トーシンホールディングス	www.toshin-group.com
 9445	フォーバルテレコム	www.forvaltel.co.jp
 9446	サカイホールディングス	sakai-holdings.co.jp
-9449	ＧＭＯインターネットグループ	www.gmo.jp
+9449	ＧＭＯインターネットグループ	group.gmo
 9450	ファイバーゲート	www.fibergate.co.jp
 9466	アイドママーケティングコミュニケーション	www.e-aidma.co.jp
 9467	アルファポリス	www.alphapolis.co.jp
 9468	ＫＡＤＯＫＡＷＡ	group.kadokawa.co.jp
-9470	学研ホールディングス	ghd.gakken.co.jp
+9470	学研ホールディングス	www.gakken.co.jp
 9474	ゼンリン	www.zenrin.co.jp
 9475	昭文社ホールディングス	www.mapple.co.jp
 9476	中央経済社ホールディングス	www.chuokeizai.co.jp
@@ -3533,7 +3533,7 @@
 9602	東宝	www.toho.co.jp
 9603	エイチ・アイ・エス	www.his.co.jp
 9605	東映	www.toei.co.jp
-9610	ウィルソン・ラーニング　ワールドワイド	www.wilsonlearning.com
+9610	ウィルソン・ラーニング　ワールドワイド	japan.wilsonlearning.com
 9612	ラックランド	www.luckland.co.jp
 9616	共立メンテナンス	www.kyoritsugroup.co.jp
 9619	イチネンホールディングス	www.ichinenhd.co.jp
@@ -3546,7 +3546,7 @@
 9632	スバル興業	subaru-kougyou.jp
 9633	東京テアトル	www.theatres.co.jp
 9635	武蔵野興業	www.musashino-k.co.jp
-9636	きんえい	www.kin-ei.co.jp
+9636	きんえい	corporate.kin-ei.co.jp
 9639	三協フロンテア	www.sankyofrontier.com
 9640	セゾンテクノロジー	www.saison-technology.com
 9644	タナベコンサルティンググループ	www.tanabeconsulting-group.com
@@ -3556,7 +3556,7 @@
 9658	ビジネスブレイン太田昭和	www.bbs.co.jp
 9661	歌舞伎座	www.kabuki-za.co.jp
 9663	ナガワ	group.nagawa.co.jp
-9672	東京都競馬	www.tokyotokeiba.co.jp
+9672	東京都競馬	tokyotokeiba.co.jp
 9678	カナモト	www.kanamoto.co.jp
 9679	ホウライ	www.horai-kk.co.jp
 9682	ＤＴＳ	www.dts.co.jp
@@ -3567,15 +3567,15 @@
 9692	シーイーシー	www.cec-ltd.co.jp
 9697	カプコン	www.capcom.co.jp
 9698	クレオ	www.creo.co.jp
-9699	ニシオホールディングス	www.nishio-rent.co.jp
+9699	ニシオホールディングス	nishio-grp.co.jp
 9701	東京會舘	www.kaikan.co.jp
 9702	アイ・エス・ビー	www.isb.co.jp
 9704	アゴーラ　ホスピタリティー　グループ	www.agora.jp
 9706	日本空港ビルデング	www.tokyo-airport-bldg.co.jp
 9708	帝国ホテル	www.imperialhotel.co.jp
 9709	ＮＣＳ＆Ａ	ncsa.jp
-9713	ロイヤルホテル	www.royalhotel.jpn.com
-9715	トランス・コスモス	www.trans-cosmos.co.jp
+9713	ロイヤルホテル	www.rihga.co.jp
+9715	トランス・コスモス	www.transcosmos.com
 9716	乃村工藝社	www.nomurakougei.co.jp
 9720	ホテル、ニューグランド	www.hotel-newgrand.co.jp
 9722	藤田観光	www.fujita-kanko.co.jp
@@ -3589,7 +3589,7 @@
 9740	セントラル警備保障	www.we-are-csp.co.jp
 9742	アイネス	www.ines.co.jp
 9743	丹青社	www.tanseisha.co.jp
-9744	メイテックグループホールディングス	www.meitec.co.jp
+9744	メイテックグループホールディングス	www.meitecgroup-holdings.com
 9746	ＴＫＣ	www.tkc.jp
 9753	アイエックス・ナレッジ	www.ikic.co.jp
 9755	応用地質	www.oyo.co.jp
@@ -3616,10 +3616,10 @@
 9816	ストライダーズ	www.striders.co.jp
 9818	大丸エナウィン	www.gas-daimaru.co.jp
 9820	エムティジェネックス	www.mt-genex.co.jp
-9823	マミーマートホールディングス	mammymart.co.jp
+9823	マミーマートホールディングス	www.mami-mart-holdings.com
 9824	泉州電業	www.senden.co.jp
 9827	リリカラ	www.lilycolor.co.jp
-9828	Ｇｅｎｋｉ　Ｇｌｏｂａｌ　Ｄｉｎｉｎｇ　Ｃｏｎｃｅｐｔｓ	www.genkisushi.co.jp
+9828	Ｇｅｎｋｉ　Ｇｌｏｂａｌ　Ｄｉｎｉｎｇ　Ｃｏｎｃｅｐｔｓ	www.genki-gdc.co.jp
 9830	トラスコ中山	www.trusco.co.jp
 9831	ヤマダホールディングス	www.yamada-holdings.jp
 9832	オートバックスセブン	www.autobacs.co.jp
@@ -3640,7 +3640,7 @@
 9869	加藤産業	www.katosangyo.co.jp
 9872	北恵	www.kitakei.jp
 9876	コックス	www.cox-online.co.jp
-9878	セキド	www.sekido.com
+9878	セキド	sekido.com
 9880	イノテック	www.innotech.co.jp
 9882	イエローハット	www.yellowhat.jp
 9885	シャルレ	www.charle.co.jp
@@ -3672,7 +3672,7 @@
 9959	アシードホールディングス	www.aseed-hd.co.jp
 9960	東テク	www.totech.co.jp
 9962	ミスミグループ本社	www.misumi.co.jp
-9969	ショクブン	www.shokubun.co.jp
+9969	ショクブン	shokubun.co.jp
 9972	アルテック	www.altech.co.jp
 9973	ＫＯＺＯホールディングス	kozohd.co.jp
 9974	ベルク	www.belc.jp
