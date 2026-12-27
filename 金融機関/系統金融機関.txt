@@ -30,11 +30,11 @@
 佐賀県信用農業協同組合連合会	www.jabank-saga.jp
 大分県信用農業協同組合連合会	www.jabank-oita.or.jp
 鹿児島県信用農業協同組合連合会	www.jabank-kagoshima.or.jp
-北海道信用漁業協同組合連合会	www.marinebank.net
+北海道信用漁業協同組合連合会	marinebank.jp
 東日本信用漁業協同組合連合会	higashinihon.jf-mbk.org
 なぎさ信用漁業協同組合連合会	www.jf-nagisa.or.jp
 広島県信用漁業協同組合連合会	www.jfmbk-hiroshima.org
-徳島県信用漁業協同組合連合会    www.tokushimagyoren.or.jp
-西日本信用漁業協同組合連合会    www.jfmb-west.or.jp
+#徳島県信用漁業協同組合連合会
+西日本信用漁業協同組合連合会	www.jfmb-west.or.jp
 愛媛県信用漁業協同組合連合会	www.jf-ehimeshingyo.or.jp
-九州信用漁業協同組合連合会	jfmb-fukuoka.or.jp
+九州信用漁業協同組合連合会	kyushu.jf-mbk.org
